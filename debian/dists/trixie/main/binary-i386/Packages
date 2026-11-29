@@ -87,6 +87,49 @@ MD5sum: 84337a71f58574a7c3c8d2ffbad498c6
 Description: debug symbols for dynfilefs
 Build-Ids: 920befe5fb1b5a2dc07d7b797cc9e4eb7bc3a49e 9d39fe51001ae05f908eb354b663366d6fc33122
 
+Package: lightdm-gtk-greeter-minios
+Version: 2.0.9-1minios1
+Architecture: i386
+Maintainer: crims0n <crims0n@minios.dev>
+Installed-Size: 619
+Depends: libayatana-ido3-0.4-0 (>= 0.4.0), libayatana-indicator3-7 (>= 0.6.0), libc6 (>= 2.34), libcairo2 (>= 1.10.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.80.0), libgtk-3-0t64 (>= 3.21.4), liblightdm-gobject-1-0 (>= 1.8.7), libx11-6
+Recommends: desktop-base, adwaita-icon-theme, gnome-themes-extra, polkitd | policykit-1
+Conflicts: lightdm-gtk-greeter
+Replaces: lightdm-gtk-greeter
+Provides: lightdm-greeter, lightdm-gtk-greeter (= 2.0.9-1minios1)
+Homepage: https://github.com/Xubuntu/lightdm-gtk-greeter
+Priority: optional
+Section: x11
+Filename: pool/main/l/lightdm-gtk-greeter-minios/lightdm-gtk-greeter-minios_2.0.9-1minios1_i386.deb
+Size: 114208
+SHA256: 85cd1676c4b90d17e2e176ad338861dbfec1dfd6d55069ef6f0df0f28b1dec48
+SHA1: 384df5e36c42b477588b31748783dc245572aa79
+MD5sum: 74ba211058fffe2fdee0a7ea2adc87da
+Description: MiniOS GTK greeter for LightDM with native fractional sizing
+ This greeter sizes the login interface for the active monitor without
+ changing its video mode. It replaces the Debian GTK greeter at the same
+ executable, configuration and session paths.
+Original-Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
+
+Package: lightdm-gtk-greeter-minios-dbgsym
+Source: lightdm-gtk-greeter-minios
+Version: 2.0.9-1minios1
+Auto-Built-Package: debug-symbols
+Architecture: i386
+Maintainer: crims0n <crims0n@minios.dev>
+Installed-Size: 213
+Depends: lightdm-gtk-greeter-minios (= 2.0.9-1minios1)
+Priority: optional
+Section: debug
+Filename: pool/main/l/lightdm-gtk-greeter-minios/lightdm-gtk-greeter-minios-dbgsym_2.0.9-1minios1_i386.deb
+Size: 130552
+SHA256: 1bc7e95c58f73a17159cc5ad90c20f1f006221624f5677db0a0b3928f1294cc1
+SHA1: 3e2f5aa5d96eaa3ef4b60d1d7eb1ad1baf21fa88
+MD5sum: ad92994e304b9d5398dec664ba3fa747
+Description: debug symbols for lightdm-gtk-greeter-minios
+Build-Ids: 848e6c0d20fbb42ea43b21897221782c389c61af
+Original-Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
+
 Package: xfce-polkit
 Version: 0.3+v20220621-3~excalibur1
 Architecture: i386
@@ -110,45 +153,50 @@ Description: Lightweight PolicyKit authentication agent for Xfce
  Interacts with PolicyKit daemon to provide
  extended privileges to GUI applications that need them.
 
-Package: xfce4-helpers
-Source: xfce4-settings
-Version: 4.20.1-1minios3
+Package: xfce4-helpers-minios
+Source: xfce4-settings-minios
+Version: 4.20.1-1minios4
 Architecture: i386
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 175
 Depends: python3, python3-urllib3
 Suggests: sensible-utils
+Conflicts: xfce4-helpers
 Breaks: libexo-common (<< 4.15), libexo-helpers
-Replaces: libexo-common (<< 4.15), libexo-helpers
+Replaces: libexo-common (<< 4.15), libexo-helpers, xfce4-helpers
+Provides: xfce4-helpers (= 4.20.1-1minios4)
 Multi-Arch: foreign
 Homepage: https://docs.xfce.org/xfce/xfce4-settings/start
 Priority: optional
 Section: xfce
-Filename: pool/main/x/xfce4-settings/xfce4-helpers_4.20.1-1minios3_i386.deb
-Size: 46124
-SHA256: 4ebffdce47a6b0a2b401e9aaf3fbc99d3384fce6ec715f2fdc0604b042f50783
-SHA1: 9e8f1aca395dea2bbe1c3d65ceb23705c60fa942
-MD5sum: cfdaf3b273b7c80d1080a0a7477612c9
+Filename: pool/main/x/xfce4-settings-minios/xfce4-helpers-minios_4.20.1-1minios4_i386.deb
+Size: 46280
+SHA256: 5579603fd5a98cea88b87d378b6c52449cc70e35622a0e06777a52b0d8df86c2
+SHA1: 4360c990fe39463ba3357483b39107839abd1672
+MD5sum: 6fcc9247a06db4ec4b703b7a4493ea40
 Description: helpers for the Xfce4 desktop environment
  This package contains the helper files in use by Xfce4 for its
  preferred applications framework.
 Original-Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 
-Package: xfce4-settings
-Version: 4.20.1-1minios3
+Package: xfce4-settings-minios
+Version: 4.20.1-1minios4
 Architecture: i386
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 5655
-Depends: exo-utils, libgarcon-common, xfce4-helpers, xfconf, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.35), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libcolord2 (>= 1.4.3), libexo-2-0 (>= 0.11.0), libfontconfig1 (>= 2.12.6), libgarcon-1-0 (>= 0.6.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.68.0), libgtk-3-0t64 (>= 3.21.5), libgtk-layer-shell0 (>= 0.5.1), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libx11-6, libxcursor1 (>> 1.1.2), libxext6, libxfce4ui-2-0 (>= 4.19.5), libxfce4util7 (>= 4.17.2), libxfconf-0-3 (>= 4.19.3), libxi6 (>= 2:1.2.0), libxklavier16 (>= 5.0), libxrandr2 (>= 2:1.2.99.3)
+Depends: exo-utils, libgarcon-common, xfce4-helpers-minios (= 4.20.1-1minios4), xfconf, libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.35), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libcolord2 (>= 1.4.3), libexo-2-0 (>= 0.11.0), libfontconfig1 (>= 2.12.6), libgarcon-1-0 (>= 0.6.2), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.68.0), libgtk-3-0t64 (>= 3.21.5), libgtk-layer-shell0 (>= 0.5.1), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libwayland-client0 (>= 1.20.0), libx11-6, libxcursor1 (>> 1.1.2), libxext6, libxfce4ui-2-0 (>= 4.19.5), libxfce4util7 (>= 4.17.2), libxfconf-0-3 (>= 4.19.3), libxi6 (>= 2:1.2.0), libxklavier16 (>= 5.0), libxrandr2 (>= 2:1.2.99.3)
 Recommends: colord, x11-utils, xiccd
+Conflicts: xfce4-settings
+Replaces: xfce4-settings
+Provides: xfce4-settings (= 4.20.1-1minios4)
 Homepage: https://docs.xfce.org/xfce/xfce4-settings/start
 Priority: optional
 Section: xfce
-Filename: pool/main/x/xfce4-settings/xfce4-settings_4.20.1-1minios3_i386.deb
-Size: 951812
-SHA256: 3517bb89a095907d7f07e6832d28274ee0a7740eb7f11a975444dc821ce3e795
-SHA1: 084da4ecbbe35ce0cf161084df2861e17d67d15a
-MD5sum: 2f2609328f8c54b85e7dad79f17a4d2d
+Filename: pool/main/x/xfce4-settings-minios/xfce4-settings-minios_4.20.1-1minios4_i386.deb
+Size: 952540
+SHA256: fcfd1b0e3312f1a3e3b9f1b90000fdccc517e646a4b10cb2e40093dee8c14abf
+SHA1: c18cbe19df2916770491c92c37ac582ca0af3043
+MD5sum: d1fa2b619910cb7285fa778019370fc2
 Description: graphical application for managing Xfce settings
  xfce4-settings is the Xfce settings manager front-end. It comes
  with several different components for configuring application-independent
@@ -163,22 +211,22 @@ Description: graphical application for managing Xfce settings
     and update of keyboard and mouse-pointer data.
 Original-Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 
-Package: xfce4-settings-dbgsym
-Source: xfce4-settings
-Version: 4.20.1-1minios3
+Package: xfce4-settings-minios-dbgsym
+Source: xfce4-settings-minios
+Version: 4.20.1-1minios4
 Auto-Built-Package: debug-symbols
 Architecture: i386
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 1735
-Depends: xfce4-settings (= 4.20.1-1minios3)
+Depends: xfce4-settings-minios (= 4.20.1-1minios4)
 Priority: optional
 Section: debug
-Filename: pool/main/x/xfce4-settings/xfce4-settings-dbgsym_4.20.1-1minios3_i386.deb
-Size: 675896
-SHA256: 23ceef0055b54a7b4b181aa675aa4cc34977341458e4a494cf7270837ff777d1
-SHA1: 9917f689990faed3eebea5950c0e075bb980635a
-MD5sum: d769984ed0ef43418c2697a23864b6ab
-Description: debug symbols for xfce4-settings
+Filename: pool/main/x/xfce4-settings-minios/xfce4-settings-minios-dbgsym_4.20.1-1minios4_i386.deb
+Size: 675900
+SHA256: dd7d420406291cad6575461adbf2c5295de6868e7709ef7c41aa8725326a9717
+SHA1: 34c3f46abac6219880803ce849c36cc02c3ed79b
+MD5sum: d3f926358957cdd02dbc5e0544257c9d
+Description: debug symbols for xfce4-settings-minios
 Build-Ids: 01d3a62fe6a6466fe98d27e7df64770033667059 10f7aea749bd0e756e98e402c4f4d5614e2275b3 122c12b7adeedac6e271bab9c0438ac3651d128e 15f264e16cad85b923539eb02d70a44f2c197105 24af4082edd71f563f050c6185a9b4ab33e7f646 590a1f35d5737dd479e5be349177b1ce47fb8f86 619aa991f6a55fbcfdf418213a512abf25e20e32 8f60b9114e878ca7a49442918c5224e5de5fdd58 98d8df717ed0a00bca41c9ea54167db9d2b49e7c 9b16f5b245f8cd445f01cdcf02d7e02e16147ae3 d72d471a3a1d30b48ed9418f6c12f35b9d4c40d1 d74372644e3f55ef9f1951d81fb882fb312fd891 f55aa76e207de33955ae396a77872b90fcded1c9
 Original-Maintainer: Debian Xfce Maintainers <debian-xfce@lists.debian.org>
 
@@ -236,43 +284,24 @@ MD5sum: 9e89543ee8382b0f009cb20ad24907ca
 Description: debug symbols for xfce4-tasklist-minios-plugin
 Build-Ids: ff55e493b32fe1d415b03263320af98838caf9e4
 
-Package: xfdesktop4
-Version: 4.20.1-1minios2
-Architecture: i386
-Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 915
-Depends: exo-utils, xfdesktop4-data (= 4.20.1-1minios2), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.9), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
-Recommends: default-dbus-session-bus | dbus-session-bus, librsvg2-common, tumbler, xdg-user-dirs
-Homepage: https://docs.xfce.org/xfce/xfdesktop/start
-Priority: optional
-Section: xfce
-Filename: pool/main/x/xfdesktop4/xfdesktop4_4.20.1-1minios2_i386.deb
-Size: 226596
-SHA256: 48aa01505889002e96e6d1266de31952605f56e0a7eba9b384dc7b41c2fb0a4e
-SHA1: e68844db7a1bc95e409179a38e887fed3bcbc349
-MD5sum: ae0302dcc02b0fbcdbeb6e5a6546565f
-Description: Xfce desktop background, icons and root menu manager
- xfdesktop4 sets the background image, provides a right-click menu to
- launch applications and can optionally show files (including application
- launchers) or iconified windows. It includes gradient support for
- background color, saturation support for background image, real multiscreen
- and xinerama support.
-
-Package: xfdesktop4-data
-Source: xfdesktop4
-Version: 4.20.1-1minios2
+Package: xfdesktop4-data-minios
+Source: xfdesktop4-minios
+Version: 4.20.1-1minios3
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 4053
+Conflicts: xfdesktop4-data
+Replaces: xfdesktop4-data
+Provides: xfdesktop4-data (= 4.20.1-1minios3)
 Multi-Arch: foreign
 Homepage: https://docs.xfce.org/xfce/xfdesktop/start
 Priority: optional
 Section: xfce
-Filename: pool/main/x/xfdesktop4/xfdesktop4-data_4.20.1-1minios2_all.deb
-Size: 1122392
-SHA256: c4e183802582458e3c937ab85de09352af2b98b9dd5ab7ef86e1e748711dd231
-SHA1: 098efaae195b4d29ac1871db0f7125bcad507939
-MD5sum: d59467d5e14186cbc1656113498975cd
+Filename: pool/main/x/xfdesktop4-minios/xfdesktop4-data-minios_4.20.1-1minios3_all.deb
+Size: 1122508
+SHA256: 2d716bb58df25f2be183b7b50f4739e7a3309182708e2fa21b05fde8c0f072e6
+SHA1: 092760421dd7a42d304afdc8fa044e4f9dec2d97
+MD5sum: 4915e554c3a7778a81254a925ae26175
 Description: Xfce desktop background, icons and root menu (common files)
  xfdesktop4 sets the background image, provides a right-click menu to
  launch applications and can optionally show files (including application
@@ -282,22 +311,47 @@ Description: Xfce desktop background, icons and root menu (common files)
  .
  This package contains architecture-independent files for xfdesktop4.
 
-Package: xfdesktop4-dbgsym
-Source: xfdesktop4
-Version: 4.20.1-1minios2
+Package: xfdesktop4-minios
+Version: 4.20.1-1minios3
+Architecture: i386
+Maintainer: crims0n <crims0n@minios.dev>
+Installed-Size: 915
+Depends: exo-utils, xfdesktop4-data-minios (= 4.20.1-1minios3), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libexo-2-0 (>= 0.11.0), libgarcon-1-0 (>= 0.3.0), libgarcon-gtk3-1-0 (>= 0.6.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.83.0), libgtk-3-0t64 (>= 3.21.4), libgtk-layer-shell0 (>= 0.6.0), libnotify4 (>= 0.7.0), libpango-1.0-0 (>= 1.44.6), libthunarx-3-0 (>= 4.17.10~), libx11-6, libxfce4ui-2-0 (>= 4.15.6), libxfce4util7 (>= 4.9.0), libxfce4windowing-0-0 (>= 4.19.9), libxfconf-0-3 (>= 4.19.3), libyaml-0-2
+Recommends: default-dbus-session-bus | dbus-session-bus, librsvg2-common, tumbler, xdg-user-dirs
+Conflicts: xfdesktop4
+Replaces: xfdesktop4
+Provides: xfdesktop4 (= 4.20.1-1minios3)
+Homepage: https://docs.xfce.org/xfce/xfdesktop/start
+Priority: optional
+Section: xfce
+Filename: pool/main/x/xfdesktop4-minios/xfdesktop4-minios_4.20.1-1minios3_i386.deb
+Size: 226672
+SHA256: 35d4c96883fa7a360902fc93156aa8abdb60aa8c927180e270c3c81ffb922a95
+SHA1: fa81ad73e7eb015c5daf2f5e138d3e7f5463cfd6
+MD5sum: 5d0a5ba2268c272cd1d46239ce0e5bc2
+Description: Xfce desktop background, icons and root menu manager
+ xfdesktop4 sets the background image, provides a right-click menu to
+ launch applications and can optionally show files (including application
+ launchers) or iconified windows. It includes gradient support for
+ background color, saturation support for background image, real multiscreen
+ and xinerama support.
+
+Package: xfdesktop4-minios-dbgsym
+Source: xfdesktop4-minios
+Version: 4.20.1-1minios3
 Auto-Built-Package: debug-symbols
 Architecture: i386
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 1189
-Depends: xfdesktop4 (= 4.20.1-1minios2)
+Depends: xfdesktop4-minios (= 4.20.1-1minios3)
 Priority: optional
 Section: debug
-Filename: pool/main/x/xfdesktop4/xfdesktop4-dbgsym_4.20.1-1minios2_i386.deb
-Size: 658700
-SHA256: 9eecfabb562d2f9d549ac1db189ea563a72de470b02c6bbf41dddd0712ecc371
-SHA1: da919098d5e7132c21dab446741fa03daf2a8f68
-MD5sum: 0320154476ecabe82b4e8d9ac04aba74
-Description: debug symbols for xfdesktop4
+Filename: pool/main/x/xfdesktop4-minios/xfdesktop4-minios-dbgsym_4.20.1-1minios3_i386.deb
+Size: 658712
+SHA256: 6531569188c7d15115cca9dc8b76c0404ef0e1de486b5374e2d99d0cf6aff159
+SHA1: 2370b5c46350cf2556b5960e88198cc0f52ef3c2
+MD5sum: b333c542e48d885c330aea37eab90724
+Description: debug symbols for xfdesktop4-minios
 Build-Ids: 3280cf3436d3773a882bd0906f72783759feeae5 cce5a4d51ba67147f872bac6ba13678334d6d55f
 
 Package: xfwm4-gl
