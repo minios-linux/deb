@@ -1587,11 +1587,11 @@ Description: MiniOS Linux configuration utility.
 
 Package: minios-deploy
 Source: minios-installer
-Version: 3.8.2
+Version: 3.8.3
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 1562
-Depends: python3 (>= 3.6), python3-dataclasses (>= 0.8-1minios2) | python3 (>= 3.7), parted, e2fsprogs, dosfstools, btrfs-progs, fdisk, mount, ntfs-3g, minios-native-dracut (= 3.8.2) | linux-initramfs-tool, openssl | whois, python3-minios-security (>= 1.0.1), udev | eudev, util-linux (>= 2.31), minios-dpkg-state (>= 12.0.0)
+Installed-Size: 1563
+Depends: python3 (>= 3.6), python3-dataclasses (>= 0.8-1minios2) | python3 (>= 3.7), parted, e2fsprogs, dosfstools, btrfs-progs, fdisk, mount, ntfs-3g, minios-native-dracut (= 3.8.3) | linux-initramfs-tool, openssl | whois, python3-minios-security (>= 1.0.1), udev | eudev, util-linux (>= 2.31), minios-dpkg-state (>= 12.0.0)
 Recommends: minios-live-config (>= 11.0.5.15), user-setup
 Suggests: minios-session (>= 2.2.0), efibootmgr, extlinux
 Breaks: minios-installer (<< 3.1.0)
@@ -1599,11 +1599,11 @@ Replaces: minios-installer (<< 3.1.0)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-deploy_3.8.2_all.deb
-Size: 271308
-SHA256: 313862d8aa1a0379abb0e56cef0fe041afdf1b375cfb8af168790149fb32cce5
-SHA1: 5ad98b3359845aa58831e3b42394eb37dd785be6
-MD5sum: abe1ae8937938d4855e125adcd1867a2
+Filename: pool/main/m/minios-installer/minios-deploy_3.8.3_all.deb
+Size: 271800
+SHA256: 1851745cee1cbdfa6edbc22102cba497950345ddf475a9552368317e29f2b980
+SHA1: eb03c7676283f67ebec9e9fbb841a7ce73b39f15
+MD5sum: 079de3ae5a5ee14cbdf3953ad9b56cc7
 Description: command-line MiniOS deployment backend
  minios-deploy provides disk discovery, installation planning, and live or
  native MiniOS deployment without a graphical interface. It is the backend
@@ -1767,19 +1767,19 @@ Description: MiniOS image composition backend (minios-image-compose)
  workspace.
 
 Package: minios-installer
-Version: 3.8.2
+Version: 3.8.3
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 327
-Depends: minios-deploy (= 3.8.2), polkitd | policykit-1, pkexec | policykit-1, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-pango-1.0, gir1.2-udisks-2.0, python3-minios-gui (>= 1.4.1), python3-minios-security (>= 1.0.1)
+Depends: minios-deploy (= 3.8.3), polkitd | policykit-1, pkexec | policykit-1, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-pango-1.0, gir1.2-udisks-2.0, python3-minios-gui (>= 1.4.1), python3-minios-security (>= 1.0.1)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-installer_3.8.2_all.deb
-Size: 86520
-SHA256: e3dd2e393963d9d0bbd0a0fbdbe128b9227b8e34073fd0a57db050a2e05acabe
-SHA1: 3a37fc70718b4dbfb6cf548ee36ff3f867dd24f6
-MD5sum: a732d0f7fd2bb3f8d02d3e0341855629
+Filename: pool/main/m/minios-installer/minios-installer_3.8.3_all.deb
+Size: 86584
+SHA256: 0f76e24370bf99345be1ed0342a3292ce8563267864a86310697719e928e300c
+SHA1: 2eedc8ebee666ea5b533c66deb7bc6db261c0670
+MD5sum: e1de5a9c6227c1aaa58a5ef9749b8c59
 Description: graphical MiniOS installation utility
  MiniOS Installer is the GTK frontend for minios-deploy. It provides guided
  live and native installation workflows while the deployment engine remains
@@ -1954,7 +1954,7 @@ Description: GTK interface for MiniOS module composition
 
 Package: minios-native-dracut
 Source: minios-installer
-Version: 3.8.2
+Version: 3.8.3
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 24
@@ -1964,11 +1964,11 @@ Provides: linux-initramfs-tool
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-native-dracut_3.8.2_all.deb
-Size: 10752
-SHA256: 90f1404b1dc582b8c315fb07a39caa4ee0977e0d318ec5a206025c74065cc87d
-SHA1: 00fc92afb3fbdd9717e689992f0f97bd79c3c96a
-MD5sum: b33a0fa727a8c20a4d47399d67436006
+Filename: pool/main/m/minios-installer/minios-native-dracut_3.8.3_all.deb
+Size: 10788
+SHA256: b31c5cec6ae161aeb051c090d5182800550c8d0b328dcc6174b5d8407529c0af
+SHA1: c7168a4960e6bdf6a825548ad77e4e1126256f04
+MD5sum: 0ec1a17ef17ae19d3a56da6b703acf61
 Description: native initramfs integration for MiniOS
  minios-native-dracut keeps dracut-core available on images that use either
  dracut-mos or livekit-mos and provides native kernel update hooks. The hooks
