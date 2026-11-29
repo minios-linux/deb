@@ -1002,32 +1002,32 @@ Description: Linux kernel headers for 6.1.147-mos-686-pae on i386
  This is useful for people who need to build external modules
 
 Package: linux-headers-6.12-mos-686
-Version: 6.12.117-1+mos1
+Version: 6.12.118-1+mos1
 Architecture: i386
 Maintainer: MiniOS Kernel Team <team@minios.dev>
-Depends: linux-headers-6.12.117-mos-686 (= 6.12.117-1+mos1)
+Depends: linux-headers-6.12.118-mos-686 (= 6.12.118-1+mos1)
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-headers-6.12-mos-686/linux-headers-6.12-mos-686_6.12.117-1+mos1_i386.deb
+Filename: pool/main/l/linux-headers-6.12-mos-686/linux-headers-6.12-mos-686_6.12.118-1+mos1_i386.deb
 Size: 788
-SHA256: faefaf21de8b1a5f7d43381f9471d396243453a7823de5e14c51033149dd853f
-SHA1: e54fd49bff0f35ff82a8c7e3841fb236f81bbc49
-MD5sum: 3d1f628401ad08710632071318eebc01
+SHA256: 8c567cb9bb6a2351b006a86319cf999b11a6e945584e210f9684ce08a5c186c8
+SHA1: ab53ed5cb354de191db6691009e087001c3d8b01
+MD5sum: 39b95087c0636bc54ae7e69ba762ebac
 Description: Header files for Linux 6.12 686 (meta-package)
  This package tracks the matching MiniOS Linux kernel build.
 
 Package: linux-headers-6.12-mos-686-pae
-Version: 6.12.117-1+mos1
+Version: 6.12.118-1+mos1
 Architecture: i386
 Maintainer: MiniOS Kernel Team <team@minios.dev>
-Depends: linux-headers-6.12.117-mos-686-pae (= 6.12.117-1+mos1)
+Depends: linux-headers-6.12.118-mos-686-pae (= 6.12.118-1+mos1)
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-headers-6.12-mos-686-pae/linux-headers-6.12-mos-686-pae_6.12.117-1+mos1_i386.deb
+Filename: pool/main/l/linux-headers-6.12-mos-686-pae/linux-headers-6.12-mos-686-pae_6.12.118-1+mos1_i386.deb
 Size: 792
-SHA256: 56de70885c0379ba90356017701cbbd6011cdba0a19b1dad7c61b4493bfcc6be
-SHA1: 5373e9202384ea760fb651498d6b96823a36fa6b
-MD5sum: 2315a3ca168a979bcd0409fd5478d64a
+SHA256: 7b9d95d22a176dd87e1d85fa015c896d146b9998d20a278998a3f5fba360c1f4
+SHA1: 6e926df3c1fda297ad9914d38eabb503ca4b30ca
+MD5sum: 877e79064af520673a505e0a28d096e4
 Description: Header files for Linux 6.12 686-pae (meta-package)
  This package tracks the matching MiniOS Linux kernel build.
 
@@ -1145,6 +1145,44 @@ Description: Linux kernel headers for 6.12.117-mos-686-pae on i386
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-6.12.118-mos-686
+Source: linux-mos-6.12
+Version: 6.12.118-1+mos1
+Architecture: i386
+Maintainer: MiniOS Kernel Team <team@minios.dev>
+Installed-Size: 52406
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-mos-6.12/linux-headers-6.12.118-mos-686_6.12.118-1+mos1_i386.deb
+Size: 8890456
+SHA256: 7ea324061c7cc0f8e5590ef90e2a72bd317c7de2b69d8a34de8bcfadbaa1021c
+SHA1: 69cd1d2c6e1fc92b2a1612486a9c5072ab7d2c8a
+MD5sum: d8f2801ca30d657299b70c7e8cb70b26
+Description: Linux kernel headers for 6.12.118-mos-686 on i386
+ This package provides kernel header files for 6.12.118-mos-686 on i386
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-6.12.118-mos-686-pae
+Source: linux-mos-6.12
+Version: 6.12.118-1+mos1
+Architecture: i386
+Maintainer: MiniOS Kernel Team <team@minios.dev>
+Installed-Size: 52412
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-mos-6.12/linux-headers-6.12.118-mos-686-pae_6.12.118-1+mos1_i386.deb
+Size: 8892932
+SHA256: 765fe7ffadf94473c5131fda831f1c802ab857cd3aaa0e54762300a443ff680c
+SHA1: d568741938baa6311a90580e40f4045c211437ca
+MD5sum: 1d8c08350e4b342ee72d0f52a1f67cc0
+Description: Linux kernel headers for 6.12.118-mos-686-pae on i386
+ This package provides kernel header files for 6.12.118-mos-686-pae on i386
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-image-6.1-mos-686
 Version: 6.1.147
 Architecture: i386
@@ -1252,32 +1290,32 @@ Description: Linux kernel, version 6.1.147-mos-686-pae
  files, version: 6.1.147-mos-686-pae.
 
 Package: linux-image-6.12-mos-686
-Version: 6.12.117-1+mos1
+Version: 6.12.118-1+mos1
 Architecture: i386
 Maintainer: MiniOS Kernel Team <team@minios.dev>
-Depends: linux-image-6.12.117-mos-686 (= 6.12.117-1+mos1)
+Depends: linux-image-6.12.118-mos-686 (= 6.12.118-1+mos1)
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-image-6.12-mos-686/linux-image-6.12-mos-686_6.12.117-1+mos1_i386.deb
+Filename: pool/main/l/linux-image-6.12-mos-686/linux-image-6.12-mos-686_6.12.118-1+mos1_i386.deb
 Size: 784
-SHA256: 4313efd8fa895ef8996bbacccc5367ac4a37ae11e347f0a0834706b943309b58
-SHA1: f771624c3ea2fdc85aacb562860908f0100aba12
-MD5sum: c5415d1860b28edec408fe47d3fe69a9
+SHA256: f43467e1a5700b0a2d61e21189ba84b65051ada7eade03bb2b5d80edf4897f9f
+SHA1: 5042a891df0d840aaf7668fbe6bbe25bb67945da
+MD5sum: d56dd192c8f74ea6609f2bcba8ef6cd9
 Description: Linux 6.12 for 686 PCs (meta-package)
  This package tracks the matching MiniOS Linux kernel build.
 
 Package: linux-image-6.12-mos-686-pae
-Version: 6.12.117-1+mos1
+Version: 6.12.118-1+mos1
 Architecture: i386
 Maintainer: MiniOS Kernel Team <team@minios.dev>
-Depends: linux-image-6.12.117-mos-686-pae (= 6.12.117-1+mos1)
+Depends: linux-image-6.12.118-mos-686-pae (= 6.12.118-1+mos1)
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-image-6.12-mos-686-pae/linux-image-6.12-mos-686-pae_6.12.117-1+mos1_i386.deb
+Filename: pool/main/l/linux-image-6.12-mos-686-pae/linux-image-6.12-mos-686-pae_6.12.118-1+mos1_i386.deb
 Size: 788
-SHA256: bea5db2eff3ff8a1feaa43958a91719e1b7d39bf5d5e7612a18f8c1c87da8cc1
-SHA1: b20cb42dff2acd24f13171e509fcddccc46532a8
-MD5sum: 756e4ae5b0db741249297ec3cdfdf24b
+SHA256: a1d32ab9cb622913cdd3f8db9946feb7ed8083e0dd4ead6096473c2b0363e302
+SHA1: 5658d3dd28de12e144c97858ae62fd3c82975f2a
+MD5sum: 863275695f6ed7969d4a6b890452a937
 Description: Linux 6.12 for 686-pae PCs (meta-package)
  This package tracks the matching MiniOS Linux kernel build.
 
@@ -1388,6 +1426,42 @@ MD5sum: b6b4564ecb097849ffbceff8331990b0
 Description: Linux kernel, version 6.12.117-mos-686-pae
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.12.117-mos-686-pae.
+
+Package: linux-image-6.12.118-mos-686
+Source: linux-mos-6.12
+Version: 6.12.118-1+mos1
+Architecture: i386
+Maintainer: MiniOS Kernel Team <team@minios.dev>
+Installed-Size: 211002
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-mos-6.12/linux-image-6.12.118-mos-686_6.12.118-1+mos1_i386.deb
+Size: 56177264
+SHA256: 2e94279515e02a62e6c9049d391cb544cd9eda33d5bf80e4da4c0113ac3829fe
+SHA1: c38319522a1a5217d882007df5f14233aac423c5
+MD5sum: 8a079d214c65069b8e4a251bde39b416
+Description: Linux kernel, version 6.12.118-mos-686
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.12.118-mos-686.
+
+Package: linux-image-6.12.118-mos-686-pae
+Source: linux-mos-6.12
+Version: 6.12.118-1+mos1
+Architecture: i386
+Maintainer: MiniOS Kernel Team <team@minios.dev>
+Installed-Size: 211654
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-mos-6.12/linux-image-6.12.118-mos-686-pae_6.12.118-1+mos1_i386.deb
+Size: 56401268
+SHA256: ea5a32099d187d7c42c2dbc571fea3083aadc4b6792d4e5415d93e49d9b6a3cb
+SHA1: 0a3d3ea5416de9ff0e15b4deb776c96f2ffecb23
+MD5sum: a0c93fd759646ea8018e9ad87dd6d5b5
+Description: Linux kernel, version 6.12.118-mos-686-pae
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.12.118-mos-686-pae.
 
 Package: macbook-charge-limit
 Version: 1.0.0-1

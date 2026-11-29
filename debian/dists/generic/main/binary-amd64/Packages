@@ -1008,17 +1008,17 @@ Description: Linux kernel headers for 6.1.147-mos-amd64 on amd64
  This is useful for people who need to build external modules
 
 Package: linux-headers-6.12-mos-amd64
-Version: 6.12.117-1+mos1
+Version: 6.12.118-1+mos1
 Architecture: amd64
 Maintainer: MiniOS Kernel Team <team@minios.dev>
-Depends: linux-headers-6.12.117-mos-amd64 (= 6.12.117-1+mos1)
+Depends: linux-headers-6.12.118-mos-amd64 (= 6.12.118-1+mos1)
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-headers-6.12-mos-amd64/linux-headers-6.12-mos-amd64_6.12.117-1+mos1_amd64.deb
-Size: 788
-SHA256: 566b0416d43f3a30c5b84eba8e87d3460ebb216e48731c1e2489ceb672ab69ae
-SHA1: a1afe9c89a53fb14163699330ebd011588864929
-MD5sum: 3094a38f2c87500c3a8a02a626718eb1
+Filename: pool/main/l/linux-headers-6.12-mos-amd64/linux-headers-6.12-mos-amd64_6.12.118-1+mos1_amd64.deb
+Size: 792
+SHA256: 2d06cffb926434102cac1766ed83f2c0885510a1da593f91dee9d6f9591415c7
+SHA1: ada7573f8f4c07629f1dde13d156da2c875133f2
+MD5sum: 1baaf2b3c3aabdbc8d2318809a7c5ba9
 Description: Header files for Linux 6.12 amd64 (meta-package)
  This package tracks the matching MiniOS Linux kernel build.
 
@@ -1076,6 +1076,25 @@ SHA1: ea7f952d75e43c4cc96b872f3f02bb18018c2e04
 MD5sum: 77df379ed8e01b8c7cc1df17ff626fd6
 Description: Linux kernel headers for 6.12.117-mos-amd64 on amd64
  This package provides kernel header files for 6.12.117-mos-amd64 on amd64
+ .
+ This is useful for people who need to build external modules
+
+Package: linux-headers-6.12.118-mos-amd64
+Source: linux-mos-6.12
+Version: 6.12.118-1+mos1
+Architecture: amd64
+Maintainer: MiniOS Kernel Team <team@minios.dev>
+Installed-Size: 53564
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-mos-6.12/linux-headers-6.12.118-mos-amd64_6.12.118-1+mos1_amd64.deb
+Size: 9223960
+SHA256: 352f6e65178e8b6539421d6f7d097cc0dba716e5ca6af3874ee5b67da450625b
+SHA1: cb93c1a20ba3fe17e51497859680dc002420c2ba
+MD5sum: d8f15dff46c16d3cfebf44a7fbfb6e9c
+Description: Linux kernel headers for 6.12.118-mos-amd64 on amd64
+ This package provides kernel header files for 6.12.118-mos-amd64 on amd64
  .
  This is useful for people who need to build external modules
 
@@ -1190,17 +1209,17 @@ Description: Linux kernel, version 6.1.147-mos-amd64
  files, version: 6.1.147-mos-amd64.
 
 Package: linux-image-6.12-mos-amd64
-Version: 6.12.117-1+mos1
+Version: 6.12.118-1+mos1
 Architecture: amd64
 Maintainer: MiniOS Kernel Team <team@minios.dev>
-Depends: linux-image-6.12.117-mos-amd64 (= 6.12.117-1+mos1)
+Depends: linux-image-6.12.118-mos-amd64 (= 6.12.118-1+mos1)
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-image-6.12-mos-amd64/linux-image-6.12-mos-amd64_6.12.117-1+mos1_amd64.deb
+Filename: pool/main/l/linux-image-6.12-mos-amd64/linux-image-6.12-mos-amd64_6.12.118-1+mos1_amd64.deb
 Size: 784
-SHA256: 2264df282a79e2a71220e6b679fbf96d50a3b1bc695fce5314e997f6c61defd0
-SHA1: 1afa699273c4ba9f973346e284a3c146e8989070
-MD5sum: f3b9de374f35029149a340edd33264cd
+SHA256: 597ca6e7b06286b8214aab9762ce54035f955fa3620f7b656d24d93a7fe9b03e
+SHA1: 8bba721e3ec8ecfcfa37b926fb0a153d9e37c221
+MD5sum: 153b2ded92ca6620b304d30165ea0932
 Description: Linux 6.12 for amd64 PCs (meta-package)
  This package tracks the matching MiniOS Linux kernel build.
 
@@ -1257,6 +1276,24 @@ MD5sum: 690b0a415104eca194f7f6586ec7a5b6
 Description: Linux kernel, version 6.12.117-mos-amd64
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.12.117-mos-amd64.
+
+Package: linux-image-6.12.118-mos-amd64
+Source: linux-mos-6.12
+Version: 6.12.118-1+mos1
+Architecture: amd64
+Maintainer: MiniOS Kernel Team <team@minios.dev>
+Installed-Size: 458802
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-mos-6.12/linux-image-6.12.118-mos-amd64_6.12.118-1+mos1_amd64.deb
+Size: 74888520
+SHA256: 0f7ffb7fbcd9701d80183e294bc72271e23550a744a870341244df15d542efc4
+SHA1: 6c7ed2734d189d8aafbfac3c67cab099462e1636
+MD5sum: 22400f3f1938453befdca4441f8703ef
+Description: Linux kernel, version 6.12.118-mos-amd64
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.12.118-mos-amd64.
 
 Package: linux-image-6.12.38-mos-amd64
 Source: linux-upstream
