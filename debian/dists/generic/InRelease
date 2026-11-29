@@ -4,23 +4,23 @@ Hash: SHA512
 Origin: Debian
 Label: MiniOS Repository
 Codename: generic
-Date: Sun, 29 Nov 2026 17:12:32 UTC
+Date: Sun, 29 Nov 2026 19:51:02 UTC
 Architectures: i386 amd64
 Components: main contrib non-free
 Description: MiniOS Repository
 MD5Sum:
- a8aa9fafd98d28bc6a18d3c98f3054d3 120136 main/binary-i386/Packages
- 521deea65b2b28798248fb2458fbbe0e 35107 main/binary-i386/Packages.gz
+ 11d709f577b9f6a0b86ec31fb5082583 120136 main/binary-i386/Packages
+ cc272386ae8b3bee9d8499c52e7e23ed 35101 main/binary-i386/Packages.gz
  ab575fca94e2f86e7a3dd03ecbf742c7 106 main/binary-i386/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/debian-installer/binary-i386/Packages
  7029066c27ac6f5ef18d660d5741979a 20 main/debian-installer/binary-i386/Packages.gz
- db1d4c5292c1e1e6d348974b2b30f967 127953 main/binary-amd64/Packages
- 9d265860e9cb25c151826800385a5b6d 38991 main/binary-amd64/Packages.gz
+ 6ac80369afe30c83d464564ab3e37b03 127953 main/binary-amd64/Packages
+ b195d11a39ffba70a0bde3afa34dc8de 38986 main/binary-amd64/Packages.gz
  edbd8193fa5f1a5660dd2a3817d6432f 107 main/binary-amd64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/debian-installer/binary-amd64/Packages
  7029066c27ac6f5ef18d660d5741979a 20 main/debian-installer/binary-amd64/Packages.gz
- 84ec47734bf9504ac663953d44837f20 78849 main/source/Sources
- 9f4ca4dc73dbb3224a73b7f3d763bf44 22699 main/source/Sources.gz
+ 220fa0b5744d32a99bced78f0eef0654 78849 main/source/Sources
+ 8827119f8c80eeb3a991b8e67fead3d3 22701 main/source/Sources.gz
  a8ab8dabdc3151f8d5e28d6b5b931b20 108 main/source/Release
  8344ed3ef89bdcf0ff9db1d4a63b33ef 10574 contrib/binary-i386/Packages
  3e63dd309e0445c54dcf92160cbc1069 3016 contrib/binary-i386/Packages.gz
@@ -49,18 +49,18 @@ MD5Sum:
  c2be92e663f530c0a88765e9813b1677 669 non-free/source/Sources.gz
  9def767867cbd04623e49f8a346b9548 112 non-free/source/Release
 SHA1:
- 1ef8e7c78647d63cc3adf54f4a9e579387297c78 120136 main/binary-i386/Packages
- 6f71ff60e6ed106617c77f975e1673d4f5d7387e 35107 main/binary-i386/Packages.gz
+ 9ffd11f6c30315e3e62ae4b27c443d69ab57acfb 120136 main/binary-i386/Packages
+ 9c199b7c1f3c0de97ad74bb2a8597d504394a549 35101 main/binary-i386/Packages.gz
  7412117ef780c7a30d5b6164eed65b5be92b85d2 106 main/binary-i386/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/debian-installer/binary-i386/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/debian-installer/binary-i386/Packages.gz
- e446dbef9708183d431b1519ad817b6f09c726d9 127953 main/binary-amd64/Packages
- 1e1e65e9851788ef691d4c3135ceb1b3294729c7 38991 main/binary-amd64/Packages.gz
+ c235dd99df75a7c3d91b6335a1643841ba97f476 127953 main/binary-amd64/Packages
+ 5c604cc07bb5a640f88b016eab2276981aa2009d 38986 main/binary-amd64/Packages.gz
  74d79c8d595eeb90b09dae5813c6fd1224f63fdb 107 main/binary-amd64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/debian-installer/binary-amd64/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/debian-installer/binary-amd64/Packages.gz
- e4e6ac307092bacec09be647914ce53fc42ac27f 78849 main/source/Sources
- 94f278356babb73b416af0c4a927c65e5d023ace 22699 main/source/Sources.gz
+ 6ba090cd0332deed47cb1e24fe7f26054cfdb124 78849 main/source/Sources
+ 80019510d30c02fd6968ee9a70561094b344bf1d 22701 main/source/Sources.gz
  003e2b354e384bf230bf7b85e8d0d28d0277f788 108 main/source/Release
  3efb3e4b0ac3d97e443c23ceda76ce626e6a7cc8 10574 contrib/binary-i386/Packages
  f530f54d2636613a48b2fafb6b5ae045c659768b 3016 contrib/binary-i386/Packages.gz
@@ -89,18 +89,18 @@ SHA1:
  a44f0a60603ff277c5b92c2d7ae17cfcc9b89285 669 non-free/source/Sources.gz
  49d9d412fc06d2c77dbf4aadb788853849f3ed79 112 non-free/source/Release
 SHA256:
- c1c9799a73ba511f2b981b544d5e22906767ce8c1c6043e353d09524d65d3d4e 120136 main/binary-i386/Packages
- a06d15b2a1c44ceb58199380bdd662c460345658c3c4da4866f5f115f985538b 35107 main/binary-i386/Packages.gz
+ e7c1e52558aa724544504c30fdf2ce19c5084d04375a6e6bbb1a59267e26c120 120136 main/binary-i386/Packages
+ c13d64de53e4057dabe7f44d2132441620f3ca7355269334445ea899f497b40c 35101 main/binary-i386/Packages.gz
  1356e5d86abf576c00b743bf45a446c927a75650bfe2f6b17d299bd3a1caf14b 106 main/binary-i386/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/debian-installer/binary-i386/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/debian-installer/binary-i386/Packages.gz
- 5258f0eba6b516ff6dabcd806bcefccb54156c708789639adfc4b6bdd9a1086f 127953 main/binary-amd64/Packages
- ff6cbeafcd48f17fd1d7dbdbbe1689bc86e5d43bd7101767d52e88300459fef1 38991 main/binary-amd64/Packages.gz
+ d97e03f8ffe01674dbad052c456f5dd66decc31ddfdf4d614e5e71605624249d 127953 main/binary-amd64/Packages
+ 2f5a8618be4b59e68b9ee7e73f25782131b3f04334b3ba45c61cf39874a137aa 38986 main/binary-amd64/Packages.gz
  a05bcef68fb12d11e6fb953b52ee6be122baee819cc83729e24b6e60084fa6c1 107 main/binary-amd64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/debian-installer/binary-amd64/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/debian-installer/binary-amd64/Packages.gz
- e5ec1996857f3ac0ad54ae0d1ab261bbe4cc2a769a49036800e6f1185b98342d 78849 main/source/Sources
- cfc52b4d4223a686d3e548743f3c8279031dd51ceac3c9c101520ef521a01e83 22699 main/source/Sources.gz
+ cedee601c34382c0d431f3197b82f9638f71deebc573b3e02ee0ed5d3cea3bcd 78849 main/source/Sources
+ 8b5b7a3c5c8805fb435eb920a74e1f616666603c3151161c6e4a3ced948072a5 22701 main/source/Sources.gz
  55f4e363a243dd2d5ac6011e4b35387ac7834ac555c7e57347d036cb0447ac23 108 main/source/Release
  a8372fd871df7fbda4c8ad7a342ea85d76e4aa3ae6d93b3c5880b08d6c114cf1 10574 contrib/binary-i386/Packages
  567e8f4d657cbc8fa1af760930f7c89951fb3909eb7cd2a5ea70841175b069dd 3016 contrib/binary-i386/Packages.gz
@@ -130,15 +130,15 @@ SHA256:
  7eabbab99b183aeed0aff3b9ae608ea2803a37d9676dd93e87b9b0cf304db751 112 non-free/source/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEIik85QmbxWE2CLDH7CDxjGi2L2wFAmsMXQAACgkQ7CDxjGi2
-L2yBvwv9FptIXaR5QTYUEEHInkgEtCoiiDjq4eDwM3AGCmr3mQ0YGGldXOCcxeAg
-5NsHEGncgcqI/wLPgwoAlEnCVik0TMG03HnX8VAdSwCgzfr0f9vdMtQd259tw/ZI
-8uOrQfJnwFGQCcQgSEUgx6lfFedmj6vojjKoZ6RGsX1iYA4tqflQwSK99/nLp2UZ
-ybRHUhjmKDzgIap+Hwm12Glngvn/1eM/cFL737psPXcsG+AmhbL7b3iSFbpNFLOw
-vgLMRpGA/JHaH31GLlwAw95IIkBB5o2FSnhz7tkH1qCb92FKV/k1ufOGDSYJxZJQ
-Fk4ejbxKYZq3Ct7LIhyA2ZgmNCMfC4trcKqfAmDKQye8IZSnOiIVILG2v2Q//glq
-s+C/hir0K8CH8N6xnpuuduRCsTLFKfTXk7dTZ46saZkp9vUMJfVfTNYc09DdLxXv
-npTg8Ds/Qu+naSJVcxV+Cj+n9/qQdMztVdCyG5WxwA4LU3AE8abIFQrQxaIeAlO0
-WCwSQ3yD
-=5+eU
+iQGzBAEBCgAdFiEEIik85QmbxWE2CLDH7CDxjGi2L2wFAmsMgiYACgkQ7CDxjGi2
+L2wzzAv+JZ67zK+Av5NDKeKt57xwL2mqDKlTGrvC3tdXzAin+7iBDxnNAVfOtPFF
+d9ykdA3hsdp+CVBfnJU/agFSJLaPpENiQHoDcnUi7XOL+uvzK4ZauTEqBVFBIcEB
+7kbcNNvLqpBm+AbGtPQ1CwBcvXyDlFvN4qSMsMIGFt7lLbnHtJQOe9D6BCI1rJVL
+4WtSqSWxA6FyJg8vP8YdEhjc3kikj0xq3coQA81hCy9i9SvYcDZbNLf8eRWsRKxu
+JY6ng8Q4JjheUKjuEysZdDt0lwPuTloYCI14HEmhBAjVjmhmNhjeDCbtLp9H6bg1
+ASpKVictrrQH68m/WK22RxYDBmZZYdNgBIBTKW7HCUyX9Ml8Xm2HKWFFkavM+tl4
+Y6yy6MDeofParWR1H19fPixeS6uF8pCP4NPWjlNpetTwOVvuQqfcP7zPzqB0UYUm
+SZ2X+9kpJ744gWVfs8yg70DTUg7VFU1I7LWAdqDh/N8yTMY+RghvOBizW7V5ejgG
+7byCaEbl
+=EaC6
 -----END PGP SIGNATURE-----
