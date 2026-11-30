@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: minios-live-config
 Binary: minios-live-config, minios-dpkg-state, minios-live-config-doc, minios-live-config-systemd, minios-live-config-sysvinit
 Architecture: any all
-Version: 12.0.3
+Version: 12.0.4
 Maintainer: crims0n <crims0n@minios.dev>
 Homepage: https://github.com/minios-linux/minios-live-config
 Standards-Version: 4.6.2
@@ -16,8 +16,8 @@ Package-List:
  minios-live-config-systemd deb misc optional arch=all
  minios-live-config-sysvinit deb misc optional arch=all
 Checksums-Sha1:
- 97e7daf4a744a47499c46155b152a8af946fed74 206892 minios-live-config_12.0.3.tar.xz
+ 23abf39b6fb4db69011f3afb065293774224b315 206952 minios-live-config_12.0.4.tar.xz
 Checksums-Sha256:
- 37e6c3abc2ac69c67315edae13330ca1e6c5cea18ecc527d6e1cbb6c3e266a9a 206892 minios-live-config_12.0.3.tar.xz
+ 055a6f1568b9a45cf46ffe252de08e2e7a0f7f73a8bf8b79d9a9d27f0706bffd 206952 minios-live-config_12.0.4.tar.xz
 Files:
- cecd5658504c1ad76cc5ca3de926bc76 206892 minios-live-config_12.0.3.tar.xz
+ 9d8e2fd83cdf7982eedbe5cffebbc5c2 206952 minios-live-config_12.0.4.tar.xz

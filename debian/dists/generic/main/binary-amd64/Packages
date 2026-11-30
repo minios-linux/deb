@@ -1538,7 +1538,7 @@ Description: command-line MiniOS deployment backend
 
 Package: minios-dpkg-state
 Source: minios-live-config
-Version: 12.0.3
+Version: 12.0.4
 Architecture: amd64
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 66
@@ -1546,11 +1546,11 @@ Depends: libc6 (>= 2.4), libglib2.0-0 (>= 2.43.2)
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: admin
-Filename: pool/main/m/minios-live-config/minios-dpkg-state_12.0.3_amd64.deb
-Size: 39824
-SHA256: 7525798b0559aa1fa4f2219235bdaf640000c7bd2875b27caed175302c3ee648
-SHA1: af451918a7c8a659ad3504e13879261baaa1c11b
-MD5sum: 65bffe0b84a36f8385dabda56b384f26
+Filename: pool/main/m/minios-live-config/minios-dpkg-state_12.0.4_amd64.deb
+Size: 39884
+SHA256: 308b2786d2f8de59d03fd4658d7c7266c51db7baa8e443c6502db98da4d1ecce
+SHA1: f6c2588cab225de164c05969b55ac3aa033869ba
+MD5sum: b5ecc6559969fa7fb88d1c96834ad1fc
 Description: module package-state decomposition and assembly for MiniOS
  Exports package-state changes as validated per-record module metadata and
  assembles ordinary dpkg status files. Provides build-root preparation and
@@ -1780,22 +1780,22 @@ Description: Scripts to build a bootable MiniOS ISO image.
  lightweight, customizable live systems.
 
 Package: minios-live-config
-Version: 12.0.3
+Version: 12.0.4
 Architecture: amd64
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 274
-Depends: minios-live-config-systemd | minios-live-config-backend, bash (>= 4.0), util-linux, minios-dpkg-state (= 12.0.3), libc6 (>= 2.4), libglib2.0-0 (>= 2.43.2)
+Depends: minios-live-config-systemd | minios-live-config-sysvinit | minios-live-config-backend, bash (>= 4.0), util-linux, minios-dpkg-state (= 12.0.4), libc6 (>= 2.4), libglib2.0-0 (>= 2.43.2)
 Recommends: iproute2 | iproute, minios-data-path, keyboard-configuration, minios-live-config-doc, locales | locales-all, sudo, user-setup
 Suggests: pciutils, wget, shared-mime-info, gdk-pixbuf2.0-bin, libgtk-3-bin, glib-2.0-bin, desktop-file-utils, xfonts-utils, fontconfig
 Conflicts: live-config
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: misc
-Filename: pool/main/m/minios-live-config/minios-live-config_12.0.3_amd64.deb
-Size: 69572
-SHA256: 37f086aff18e56f1071f10758609d6fc25a3f6f025a7affabf8e5a8bd196e8d8
-SHA1: b52dc574b8b86b875bf755b8ca96c660f832b1aa
-MD5sum: 01922cf2edbfd43e821d051b279ec60e
+Filename: pool/main/m/minios-live-config/minios-live-config_12.0.4_amd64.deb
+Size: 69664
+SHA256: a5a643b0b82469630ae196ea612c82f2b6690bd9e7f52ad71bfb9875d0a80438
+SHA1: 74834e35b25f6a498f696915bf742ff24a24a967
+MD5sum: e3875d5837e41e22a4e237e0e1224641
 Description: Live System Configuration Components
  The Debian Live project maintains the components to build Debian based Live
  systems and the official Debian Live images themselves.
@@ -1808,7 +1808,7 @@ Description: Live System Configuration Components
 
 Package: minios-live-config-doc
 Source: minios-live-config
-Version: 12.0.3
+Version: 12.0.4
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 191
@@ -1817,11 +1817,11 @@ Multi-Arch: foreign
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: doc
-Filename: pool/main/m/minios-live-config/minios-live-config-doc_12.0.3_all.deb
-Size: 139376
-SHA256: 82a986016e3c8dfd53ea8b07841641d4550dbc75a367b73bd3513c58d2beda3a
-SHA1: 9ff94c1cac39a4c1b29fab39a2df4190ff9734f4
-MD5sum: 9c35dd2451e0ffe74669e8b6bad9bd91
+Filename: pool/main/m/minios-live-config/minios-live-config-doc_12.0.4_all.deb
+Size: 139416
+SHA256: 83b84122fd83ba04b5512d157dd4f22f4a18104d7cfa9f599eb2204a94830e80
+SHA1: 90dafe5a06f5c33a401ce168f35cb30653752ecf
+MD5sum: 2d5a2aab352430972bfe2dbf9ac3ada3
 Description: Live System Configuration Components (documentation)
  live-config contains the components that configure a live system during the
  boot process (late userspace).
@@ -1830,7 +1830,7 @@ Description: Live System Configuration Components (documentation)
 
 Package: minios-live-config-systemd
 Source: minios-live-config
-Version: 12.0.3
+Version: 12.0.4
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 45
@@ -1842,11 +1842,11 @@ Provides: live-config-backend, minios-live-config-backend
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: misc
-Filename: pool/main/m/minios-live-config/minios-live-config-systemd_12.0.3_all.deb
-Size: 27844
-SHA256: 5d6412d31e72cafe276ddb1fb21fa8d6266a70534f8dc8ef7b71268c61b53cf6
-SHA1: f0e7d2fa54d0395e3a845170fcd213fadb914885
-MD5sum: b4fb5fda7e0b3b0202cc0c60a40f5b58
+Filename: pool/main/m/minios-live-config/minios-live-config-systemd_12.0.4_all.deb
+Size: 27900
+SHA256: b33d2f814a9910b1e62b4583913a29d88648cc0eb8d1918e3da1d8223872f306
+SHA1: 1de88f5043e5f16d6495d648c4446f7038dede34
+MD5sum: fc5e692adeff04b25f6c11d5f3dc8313
 Description: Live System Configuration Components (systemd backend)
  The Debian Live project maintains the components to build Debian based Live
  systems and the official Debian Live images themselves.
@@ -1858,10 +1858,10 @@ Description: Live System Configuration Components (systemd backend)
 
 Package: minios-live-config-sysvinit
 Source: minios-live-config
-Version: 12.0.2
+Version: 12.0.4
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 36
+Installed-Size: 52
 Depends: sysvinit-core | sysvinit (<< 2.88dsf-44), mount, util-linux
 Conflicts: live-config-backend, live-config-sysvinit, minios-live-config-backend
 Replaces: live-config-backend, live-config-sysvinit, minios-live-config-backend
@@ -1869,11 +1869,11 @@ Provides: live-config-backend, minios-live-config-backend
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: misc
-Filename: pool/main/m/minios-live-config/minios-live-config-sysvinit_12.0.2_all.deb
-Size: 10464
-SHA256: 35d421ca0b8e15112373b90c6dccdd0a293f044f2a7e98818c5105224d1d9820
-SHA1: 1649f45695214dbd48ebf2c8beb74d00c0018119
-MD5sum: 75410f687bf16daf4be0c309b11821ec
+Filename: pool/main/m/minios-live-config/minios-live-config-sysvinit_12.0.4_all.deb
+Size: 28920
+SHA256: f3e1b0eb7e9f6faa898ffe83ca46b360c89e6067ee873cf6f5cd61b42d76dd3d
+SHA1: e44d7e0191c88676cf5da5887a308d0b0452cf19
+MD5sum: e68c9aa80dccb70aadb376f4b68856f1
 Description: Live System Configuration Components (sysvinit backend)
  The Debian Live project maintains the components to build Debian based Live
  systems and the official Debian Live images themselves.
