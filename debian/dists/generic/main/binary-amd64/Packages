@@ -1620,19 +1620,19 @@ Description: MiniOS shared GUI styling (canonical stylesheet)
  applications, which adopt the stylesheet by loading it explicitly.
 
 Package: minios-help
-Version: 1.0.20
+Version: 1.0.21
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 24450
+Installed-Size: 24802
 Depends: python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-gio-2.0, python3-minios-gui (>= 1.4.0), librsvg2-common
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-help/minios-help_1.0.20_all.deb
-Size: 1449672
-SHA256: cc2ed490024da041483ba25b508f26e91f22487bd5775f21682c06c2415c164b
-SHA1: 516b065c886fb02bb2717ea064b13787d4487a18
-MD5sum: a012a0a342a81a8c993cb46cb8753c87
+Filename: pool/main/m/minios-help/minios-help_1.0.21_all.deb
+Size: 1483568
+SHA256: 6e522a0c642766ed805cd7efb86b67a213858d3f93caeb736eaab524c338bbed
+SHA1: 7745f10b3ce4a5ba13412ec6a96afd40cfab3f2b
+MD5sum: 0c8911222fcc6d041081de020e5a9f8b
 Description: offline MiniOS documentation viewer
  Native GTK 3 application for browsing the MiniOS documentation installed on
  the local system. It provides section navigation, local full-text search,
