@@ -40,19 +40,19 @@ Description: default icon theme of GNOME.
 
 Package: aufs-ng-dkms
 Source: aufs-ng
-Version: 0~git20261120.931e50b-0minios1
+Version: 0~git20261130.5df7879-0minios1
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 246
+Installed-Size: 278
 Depends: dkms (>= 3.0.11)
 Homepage: https://github.com/fulalas/aufs-ng
 Priority: optional
 Section: kernel
-Filename: pool/main/a/aufs-ng/aufs-ng-dkms_0~git20261120.931e50b-0minios1_all.deb
-Size: 62380
-SHA256: cb5ca6cdfecb137fb9d506abbf45182a1adc9c4e9c7284c69bbbf0eb3ef28b0e
-SHA1: 61ca1e221b2af2d429db026bdb589573bf63742c
-MD5sum: ea3aa55068bbdf614d41d7c187cede09
+Filename: pool/main/a/aufs-ng/aufs-ng-dkms_0~git20261130.5df7879-0minios1_all.deb
+Size: 68284
+SHA256: 8de066225298f2da7511b0351d29749ebfc337ee96f036339be9b86f21fbe403
+SHA1: be9192071a15f3431c9d33f7809adce488582d53
+MD5sum: 366c4587a86ed87c58f88c6fdf32fe17
 Description: standalone AUFS-compatible union filesystem in DKMS format
  aufs-ng is a small, standalone union filesystem intended as a drop-in
  kernel-side replacement for AUFS, primarily for live Linux systems. It uses
