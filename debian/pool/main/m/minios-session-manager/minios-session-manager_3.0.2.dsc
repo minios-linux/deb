@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: minios-session-manager
 Binary: minios-session, minios-session-manager
 Architecture: all
-Version: 3.0.1
+Version: 3.0.2
 Maintainer: crims0n <crims0n@minios.dev>
 Homepage: https://minios.dev
 Standards-Version: 4.5.1
@@ -13,8 +13,8 @@ Package-List:
  minios-session deb utils optional arch=all
  minios-session-manager deb utils optional arch=all
 Checksums-Sha1:
- f7c0d5ed4a8d06e26bd8e88066c3ba5c970df74e 306840 minios-session-manager_3.0.1.tar.xz
+ a6dac7c24463ff1bea608bbcebd6e5632749fc56 306744 minios-session-manager_3.0.2.tar.xz
 Checksums-Sha256:
- abceec65c45707eba5f2336604b18e4e849d711b062efe621f6b7f91e5597285 306840 minios-session-manager_3.0.1.tar.xz
+ b5f1391247a3bada31e2f1692294e70cade33769c97c74d3c8949263b19cac04 306744 minios-session-manager_3.0.2.tar.xz
 Files:
- 62f691dd6e117fd2ea345d5339c83f64 306840 minios-session-manager_3.0.1.tar.xz
+ 24e77b5e8a7b97a294a704d50bc7abdd 306744 minios-session-manager_3.0.2.tar.xz

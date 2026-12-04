@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: minios-image-builder
 Binary: minios-image-compose, minios-image-builder
 Architecture: all
-Version: 1.5.3
+Version: 1.6.0
 Maintainer: crims0n <crims0n@minios.dev>
 Homepage: https://minios.dev
 Standards-Version: 4.1.3
@@ -11,8 +11,8 @@ Package-List:
  minios-image-builder deb utils optional arch=all
  minios-image-compose deb utils optional arch=all
 Checksums-Sha1:
- 78d068b5563c2afa94862b6c8e1072a79841c2b6 521088 minios-image-builder_1.5.3.tar.xz
+ c9a78cf6588710ce01b0445111bebdfed80621e4 524760 minios-image-builder_1.6.0.tar.xz
 Checksums-Sha256:
- c8ea6b28f0d0ae52b5b183a6e7c42eeba2127fac6d418c48a34f0c2590b608ba 521088 minios-image-builder_1.5.3.tar.xz
+ 99d4e25b665da929e16584130ff095f34c3aa27a4d28fa6991cd8c92ea8c0835 524760 minios-image-builder_1.6.0.tar.xz
 Files:
- 9f25c92e48b5925bd0fa6a68365dc491 521088 minios-image-builder_1.5.3.tar.xz
+ 4b29dcc0ff9411da4ea67476340868b1 524760 minios-image-builder_1.6.0.tar.xz

@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: minios-help
 Binary: minios-help
 Architecture: all
-Version: 1.0.21
+Version: 1.0.22
 Maintainer: crims0n <crims0n@minios.dev>
 Homepage: https://minios.dev
 Standards-Version: 4.1.4
@@ -12,8 +12,8 @@ Build-Depends: debhelper (>= 11), desktop-file-utils, gettext, python3 (>= 3.6),
 Package-List:
  minios-help deb utils optional arch=all
 Checksums-Sha1:
- e39f784cb5ed9814950d0aa8daa7adecfd0eea16 1495636 minios-help_1.0.21.tar.xz
+ 4e8752dbedac1cca86748890a7d8b7816835ea33 1501340 minios-help_1.0.22.tar.xz
 Checksums-Sha256:
- c41d9824c066d015e4713b955ad9da43e21baede893b0f5f3282a65eed7b14d7 1495636 minios-help_1.0.21.tar.xz
+ c94a52e2b44d9333e5c215a97d147573d9ef19f97c3b9bad503081832174f119 1501340 minios-help_1.0.22.tar.xz
 Files:
- 68c8d458d3b11f8ec8553f5f6f6a184f 1495636 minios-help_1.0.21.tar.xz
+ 8ab05214813a8f093d799d6d0a2b6107 1501340 minios-help_1.0.22.tar.xz

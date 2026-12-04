@@ -1568,7 +1568,7 @@ Description: MiniOS themes and artwork
  This package contains the MiniOS themes and artwork.
 
 Package: minios-configurator
-Version: 3.3.2
+Version: 3.3.3
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 376
@@ -1576,34 +1576,34 @@ Depends: polkitd | policykit-1, pkexec | policykit-1, python3 (>= 3.6), python3-
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-configurator/minios-configurator_3.3.2_all.deb
-Size: 75408
-SHA256: 9cb2781f5d2bfba4a74e6409ce8aedbfd223e4bf496edf425fcd9f66572013ec
-SHA1: 57b88066bf2de17f3966925573427d6215458e40
-MD5sum: 4d1a403cfa2ad3e1200ef832b65a11e6
+Filename: pool/main/m/minios-configurator/minios-configurator_3.3.3_all.deb
+Size: 77244
+SHA256: bdbe2d282318e4334c21cf7db7d8b810fe4d025f1bbf81349658f029f575f1f4
+SHA1: 2a20ec752e14fd2a52003f41eddb254b4c33675b
+MD5sum: bfb778e95910d0482068337f239adda8
 Description: MiniOS Linux configuration utility.
  MiniOS Configurator is a utility specially designed for quick and easy
  configure MiniOS.
 
 Package: minios-deploy
 Source: minios-installer
-Version: 3.9.1
+Version: 3.10.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 1576
-Depends: python3 (>= 3.6), python3-dataclasses (>= 0.8-1minios2) | python3 (>= 3.7), parted, e2fsprogs, dosfstools, btrfs-progs, fdisk, mount, ntfs-3g, efibootmgr, minios-native-dracut (= 3.9.1) | linux-initramfs-tool, openssl | whois, python3-minios-security (>= 1.0.1), udev | eudev, util-linux (>= 2.31), minios-dpkg-state (>= 12.0.0)
+Installed-Size: 1597
+Depends: python3 (>= 3.6), python3-dataclasses (>= 0.8-1minios2) | python3 (>= 3.7), parted, e2fsprogs, dosfstools, btrfs-progs, fdisk, mount, ntfs-3g, efibootmgr, minios-native-dracut (= 3.10.0) | linux-initramfs-tool, openssl | whois, python3-minios-security (>= 1.0.1), udev | eudev, util-linux (>= 2.31)
 Recommends: minios-live-config (>= 11.0.5.15), user-setup
-Suggests: minios-session (>= 2.2.0), extlinux
+Suggests: minios-session (>= 2.2.0), extlinux, minios-dpkg-state (>= 12.0.0)
 Breaks: minios-installer (<< 3.1.0)
 Replaces: minios-installer (<< 3.1.0)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-deploy_3.9.1_all.deb
-Size: 277668
-SHA256: 3989fa6849760a23400f8ffb1031295a89b41b83bbdec65d6a389a2a0d07bbb3
-SHA1: ca85974d96abb08bb8666fb3ede8b53c5006247b
-MD5sum: f14231d14fe2976d5c5e02523ec59230
+Filename: pool/main/m/minios-installer/minios-deploy_3.10.0_all.deb
+Size: 281860
+SHA256: 1933f58ed148c5f88fa0e6f659c3b1763cb1d82aee49af672d41b4238cf88cda
+SHA1: 37f9b54bc09ec65d64851388a9dd2c84277660e0
+MD5sum: 0c3d5f073800d90147750199139d72b8
 Description: command-line MiniOS deployment backend
  minios-deploy provides disk discovery, installation planning, and live or
  native MiniOS deployment without a graphical interface. It is the backend
@@ -1611,19 +1611,19 @@ Description: command-line MiniOS deployment backend
 
 Package: minios-dpkg-state
 Source: minios-live-config
-Version: 12.0.4
+Version: 12.1.0
 Architecture: i386
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 65
+Installed-Size: 70
 Depends: libc6 (>= 2.4), libglib2.0-0 (>= 2.43.2)
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: admin
-Filename: pool/main/m/minios-live-config/minios-dpkg-state_12.0.4_i386.deb
-Size: 40996
-SHA256: 0fb0d92a70725f42b1d25570253ad5628c81bee4f61fe78f446e52c4c71895d8
-SHA1: ec58a79f18269fa905d129103c22e5bd5dbad41c
-MD5sum: 72f94aa1eab82afb3b394d8d731bbc17
+Filename: pool/main/m/minios-live-config/minios-dpkg-state_12.1.0_i386.deb
+Size: 42632
+SHA256: 0a568937f53a2af1ec8b65ee6416431850c748a61bf7b6476b6c58c109077a02
+SHA1: 151cdd1ace2f603771f6c9f08bd56fa21d56b28c
+MD5sum: 68d9f9e1afc6f7e0a3dec20152cce436
 Description: module package-state decomposition and assembly for MiniOS
  Exports package-state changes as validated per-record module metadata and
  assembles ordinary dpkg status files. Provides build-root preparation and
@@ -1693,19 +1693,19 @@ Description: MiniOS shared GUI styling (canonical stylesheet)
  applications, which adopt the stylesheet by loading it explicitly.
 
 Package: minios-help
-Version: 1.0.21
+Version: 1.0.22
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 24802
+Installed-Size: 24912
 Depends: python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-gio-2.0, python3-minios-gui (>= 1.4.0), librsvg2-common
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-help/minios-help_1.0.21_all.deb
-Size: 1483568
-SHA256: 6e522a0c642766ed805cd7efb86b67a213858d3f93caeb736eaab524c338bbed
-SHA1: 7745f10b3ce4a5ba13412ec6a96afd40cfab3f2b
-MD5sum: 0c8911222fcc6d041081de020e5a9f8b
+Filename: pool/main/m/minios-help/minios-help_1.0.22_all.deb
+Size: 1490300
+SHA256: 2ddf23f984cbf2e724b5e5ededfc114cecd60a7b98db3c4ba504710e08c26513
+SHA1: 82461165d8740e49222ca428f1d498f56c8a394c
+MD5sum: d8d9b69be79a924cadd092609ad23c8a
 Description: offline MiniOS documentation viewer
  Native GTK 3 application for browsing the MiniOS documentation installed on
  the local system. It provides section navigation, local full-text search,
@@ -1713,20 +1713,20 @@ Description: offline MiniOS documentation viewer
  native GTK widgets without WebKit or network access.
 
 Package: minios-image-builder
-Version: 1.5.3
+Version: 1.6.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 2134
-Depends: minios-image-compose (= 1.5.3), python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-gio-2.0, polkitd | policykit-1, pkexec | policykit-1, python3-minios-gui (>= 1.4.0), librsvg2-common
+Installed-Size: 2135
+Depends: minios-image-compose (= 1.6.0), python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-gio-2.0, polkitd | policykit-1, pkexec | policykit-1, python3-minios-gui (>= 1.4.0), librsvg2-common
 Recommends: minios-tools (>= 1.6.3), minios-data-path, policykit-1-gnome | lxpolkit, udisks2
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-image-builder/minios-image-builder_1.5.3_all.deb
-Size: 309676
-SHA256: 61a68e6f9ef02d25deda019dd0d5858f424cdff795ed8f524b657ece42afc3d0
-SHA1: 4bc34540189b15e08da79ca73ff40cdc7e394cfe
-MD5sum: 625a40f4fda168d3741102e362670451
+Filename: pool/main/m/minios-image-builder/minios-image-builder_1.6.0_all.deb
+Size: 310088
+SHA256: b63a25442f14bb0cbdd11807f683bfb8a7be45cece79193778d1e6a4f84d275a
+SHA1: 572e8b73d9ff99f3d8e34ac6b251d892a428f253
+MD5sum: 9e6427c95a2b8bd06f4566dd6ca09ab7
 Description: customize the running MiniOS as a verified bootable image
  MiniOS Image Builder is a GTK project workspace for remastering MiniOS from
  the running session, a mounted ISO image, or an optical disc. It composes .sb
@@ -1741,20 +1741,21 @@ Description: customize the running MiniOS as a verified bootable image
 
 Package: minios-image-compose
 Source: minios-image-builder
-Version: 1.5.3
+Version: 1.6.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 648
-Depends: python3 (>= 3.6), gettext-base, mawk, xorriso, squashfs-tools, minios-dpkg-state (>= 12.0.0), e2fsprogs
+Installed-Size: 657
+Depends: python3 (>= 3.6), gettext-base, mawk, xorriso, squashfs-tools, e2fsprogs
 Recommends: minios-tools (>= 1.6.3), minios-data-path, polkitd | policykit-1, pkexec | policykit-1
+Suggests: minios-dpkg-state (>= 12.0.0)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-image-builder/minios-image-compose_1.5.3_all.deb
-Size: 163072
-SHA256: db95c1c897b8e3ff2743a4ecdbca8a8684dbd0d2f72825c4de5d455b5202b7cc
-SHA1: 36f94f8b4df881fec3516ae282aab79423360e67
-MD5sum: cdca227440100ee8279133131f648466
+Filename: pool/main/m/minios-image-builder/minios-image-compose_1.6.0_all.deb
+Size: 165464
+SHA256: 5546afa7e7045b18c5139ff6a129c0dde99a9c1f6c6df0bb0090fba11b0994d2
+SHA1: 64e5e73416c78d07c60cdc836b80c9a30d683af9
+MD5sum: 9acabd67ac17b0743ec310ea2a5a1e06
 Description: MiniOS image composition backend (minios-image-compose)
  minios-image-compose composes a bootable MiniOS ISO image from an immutable or
  identity-bound MiniOS source reference, ordered .sb modules and a live
@@ -1767,19 +1768,19 @@ Description: MiniOS image composition backend (minios-image-compose)
  workspace.
 
 Package: minios-installer
-Version: 3.9.1
+Version: 3.10.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 334
-Depends: minios-deploy (= 3.9.1), polkitd | policykit-1, pkexec | policykit-1, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-pango-1.0, gir1.2-udisks-2.0, python3-minios-gui (>= 1.4.1), python3-minios-security (>= 1.0.1)
+Depends: minios-deploy (= 3.10.0), polkitd | policykit-1, pkexec | policykit-1, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-pango-1.0, gir1.2-udisks-2.0, python3-minios-gui (>= 1.4.1), python3-minios-security (>= 1.0.1)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-installer_3.9.1_all.deb
-Size: 88016
-SHA256: 3d8e4501ca2141bfb464f8ee49e5dae298079b94e8a1aa428365f730fd21ef36
-SHA1: a389df861717b75dd4e44628eb6b32d05c34edce
-MD5sum: e8d0c7113fbfc4cbdfa844a4c1858827
+Filename: pool/main/m/minios-installer/minios-installer_3.10.0_all.deb
+Size: 88136
+SHA256: c92c00caaadba54d18e9d0e9e59461119bcc0debe90a85e01a098c9dda84d7e0
+SHA1: a8d1221bc748fe5f0ff6ffd39059c24f3e899efb
+MD5sum: e69319967caa96b546d371b8d9be61f0
 Description: graphical MiniOS installation utility
  MiniOS Installer is the GTK frontend for minios-deploy. It provides guided
  live and native installation workflows while the deployment engine remains
@@ -1830,22 +1831,22 @@ Description: graphical kernel manager for MiniOS
  behind the standalone CLI interface.
 
 Package: minios-live-config
-Version: 12.0.4
+Version: 12.1.0
 Architecture: i386
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 273
-Depends: minios-live-config-systemd | minios-live-config-sysvinit | minios-live-config-backend, bash (>= 4.0), util-linux, minios-dpkg-state (= 12.0.4), libc6 (>= 2.4), libglib2.0-0 (>= 2.43.2)
+Installed-Size: 297
+Depends: minios-live-config-systemd | minios-live-config-sysvinit | minios-live-config-backend, bash (>= 4.0), util-linux, libc6 (>= 2.4), libglib2.0-0 (>= 2.43.2)
 Recommends: iproute2 | iproute, minios-data-path, keyboard-configuration, minios-live-config-doc, locales | locales-all, sudo, user-setup
-Suggests: pciutils, wget, shared-mime-info, gdk-pixbuf2.0-bin, libgtk-3-bin, glib-2.0-bin, desktop-file-utils, xfonts-utils, fontconfig
+Suggests: pciutils, minios-dpkg-state, wget, shared-mime-info, gdk-pixbuf2.0-bin, libgtk-3-bin, glib-2.0-bin, desktop-file-utils, xfonts-utils, fontconfig
 Conflicts: live-config
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: misc
-Filename: pool/main/m/minios-live-config/minios-live-config_12.0.4_i386.deb
-Size: 70516
-SHA256: 62a59223bba6bdf388408e671cf684aebacae33a32a6780cc9fe76b6fdf702fa
-SHA1: bc6408081097eaacaecad73a5dacc0eb2b13284a
-MD5sum: 51aa663165b1513272b9f90f9e89db27
+Filename: pool/main/m/minios-live-config/minios-live-config_12.1.0_i386.deb
+Size: 77324
+SHA256: f04c478ce8b26b091643220fa00a1f31ca5cb2af9ff663c502d3e86d6475e1ed
+SHA1: 9ca6373e860b848e7a45bfe3f16e6f50c4ada3e7
+MD5sum: d0284ac91b1e61aa4a3a7c4d80da9714
 Description: Live System Configuration Components
  The Debian Live project maintains the components to build Debian based Live
  systems and the official Debian Live images themselves.
@@ -1858,20 +1859,20 @@ Description: Live System Configuration Components
 
 Package: minios-live-config-doc
 Source: minios-live-config
-Version: 12.0.4
+Version: 12.1.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 191
+Installed-Size: 193
 Conflicts: live-config-doc
 Multi-Arch: foreign
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: doc
-Filename: pool/main/m/minios-live-config/minios-live-config-doc_12.0.4_all.deb
-Size: 139416
-SHA256: 83b84122fd83ba04b5512d157dd4f22f4a18104d7cfa9f599eb2204a94830e80
-SHA1: 90dafe5a06f5c33a401ce168f35cb30653752ecf
-MD5sum: 2d5a2aab352430972bfe2dbf9ac3ada3
+Filename: pool/main/m/minios-live-config/minios-live-config-doc_12.1.0_all.deb
+Size: 141472
+SHA256: 335b2e4590f6bf43426f1a0160208f4df5a69356ac7ff3a9689737e04be3bea9
+SHA1: 38cc4dbb3bc049dd30008a853f4be37e8ec70653
+MD5sum: beffa7ff525b77aeaf9555df30511a15
 Description: Live System Configuration Components (documentation)
  live-config contains the components that configure a live system during the
  boot process (late userspace).
@@ -1880,7 +1881,7 @@ Description: Live System Configuration Components (documentation)
 
 Package: minios-live-config-systemd
 Source: minios-live-config
-Version: 12.0.4
+Version: 12.1.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 45
@@ -1892,11 +1893,11 @@ Provides: live-config-backend, minios-live-config-backend
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: misc
-Filename: pool/main/m/minios-live-config/minios-live-config-systemd_12.0.4_all.deb
-Size: 27900
-SHA256: b33d2f814a9910b1e62b4583913a29d88648cc0eb8d1918e3da1d8223872f306
-SHA1: 1de88f5043e5f16d6495d648c4446f7038dede34
-MD5sum: fc5e692adeff04b25f6c11d5f3dc8313
+Filename: pool/main/m/minios-live-config/minios-live-config-systemd_12.1.0_all.deb
+Size: 28060
+SHA256: 317b0e4e343e966cc0b08ad6454bf83dfc1a6ec27a738b4d39566ec38583198e
+SHA1: f935daa3538027799ae1081fbe764e56da59bc15
+MD5sum: 76243a962be1fd91c0490bad85e3e3b3
 Description: Live System Configuration Components (systemd backend)
  The Debian Live project maintains the components to build Debian based Live
  systems and the official Debian Live images themselves.
@@ -1908,7 +1909,7 @@ Description: Live System Configuration Components (systemd backend)
 
 Package: minios-live-config-sysvinit
 Source: minios-live-config
-Version: 12.0.4
+Version: 12.1.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 52
@@ -1919,11 +1920,11 @@ Provides: live-config-backend, minios-live-config-backend
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: misc
-Filename: pool/main/m/minios-live-config/minios-live-config-sysvinit_12.0.4_all.deb
-Size: 28920
-SHA256: f3e1b0eb7e9f6faa898ffe83ca46b360c89e6067ee873cf6f5cd61b42d76dd3d
-SHA1: e44d7e0191c88676cf5da5887a308d0b0452cf19
-MD5sum: e68c9aa80dccb70aadb376f4b68856f1
+Filename: pool/main/m/minios-live-config/minios-live-config-sysvinit_12.1.0_all.deb
+Size: 29076
+SHA256: 3e051b087c44812178b2942af5327a370fc644404f7d7758e866133c08168434
+SHA1: bada924868443c5f193c95ce2339aabc3ab91eac
+MD5sum: 0acc6eaead1926e6616d8b0d9aeac393
 Description: Live System Configuration Components (sysvinit backend)
  The Debian Live project maintains the components to build Debian based Live
  systems and the official Debian Live images themselves.
@@ -1954,7 +1955,7 @@ Description: GTK interface for MiniOS module composition
 
 Package: minios-native-dracut
 Source: minios-installer
-Version: 3.9.1
+Version: 3.10.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 24
@@ -1964,11 +1965,11 @@ Provides: linux-initramfs-tool
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-native-dracut_3.9.1_all.deb
-Size: 10968
-SHA256: e41e70d94b5ad0e0728c8c3a849ff6f7c8feda743be699c504285d1ea0954e52
-SHA1: 559a00b1098411d541de2193e1432ae3da584480
-MD5sum: 824841dae48f68a2a2a1a66e478dda91
+Filename: pool/main/m/minios-installer/minios-native-dracut_3.10.0_all.deb
+Size: 11084
+SHA256: 3a7433e0a435c7282e27ba3ee6e2d314571634d168ce87e9460c0843c283f2a2
+SHA1: 3480a8dd7708b7803831f7df7bf892779a31c01a
+MD5sum: 801963ede36b840fac45aed66e6c0bdf
 Description: native initramfs integration for MiniOS
  minios-native-dracut keeps dracut-core available on images that use either
  dracut-mos or livekit-mos and provides native kernel update hooks. The hooks
@@ -1976,11 +1977,11 @@ Description: native initramfs integration for MiniOS
 
 Package: minios-session
 Source: minios-session-manager
-Version: 3.0.1
+Version: 3.0.2
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 1153
-Depends: lsb-base, python3 (>= 3.6), minios-tools (>= 1.9.0), minios-data-path, cryptsetup, zstd, rsync, e2fsprogs, util-linux (>= 2.31)
+Depends: lsb-base, python3 (>= 3.6), minios-tools (>= 1.9.2), minios-data-path, cryptsetup, zstd, rsync, e2fsprogs, util-linux (>= 2.31)
 Recommends: dynblk (>= 1.0.0), dynblk-dkms (>= 1.0.0), polkitd | policykit-1, pkexec | policykit-1
 Suggests: dynfilefs (>= 6.04-1~minios1)
 Breaks: minios-session-manager (<< 1.3.0)
@@ -1988,30 +1989,30 @@ Replaces: minios-session-manager (<< 1.3.0)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-session-manager/minios-session_3.0.1_all.deb
-Size: 211084
-SHA256: 3ce7ae357a6c489fa0d85b849a5f372f80dd52f69db063f3ad732f1409975cb9
-SHA1: 297b8cd1097f0cbdf1ca72862d5c3ada3ca123c4
-MD5sum: 86c331e0f985c81fee823c004ab3f861
+Filename: pool/main/m/minios-session-manager/minios-session_3.0.2_all.deb
+Size: 211372
+SHA256: c2664a020ed4602b431f517ef568e555dbe55325ff590b4e599512b106b441df
+SHA1: 7636f32a9c9036be8ab87df743d5442ee5cd14da
+MD5sum: 7fa7999f6f97540d2cd6f948ab57842b
 Description: command-line session management backend for MiniOS
  minios-session provides the non-graphical persistent-session backend,
  persistence guard, and autosave integration used by MiniOS Session Manager.
  It can also be used directly from a terminal or automation.
 
 Package: minios-session-manager
-Version: 3.0.1
+Version: 3.0.2
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 250
-Depends: minios-session (= 3.0.1), python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, python3-minios-gui (>= 1.4.0), polkitd | policykit-1, pkexec | policykit-1
+Depends: minios-session (= 3.0.2), python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, python3-minios-gui (>= 1.4.0), polkitd | policykit-1, pkexec | policykit-1
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-session-manager/minios-session-manager_3.0.1_all.deb
-Size: 67012
-SHA256: 740a9d141d798c4e8030e5159f770117e5b7092affd3a11bb6d4de360d10fb25
-SHA1: b54247f90c653606f23d83a9e91ce62e223474de
-MD5sum: 86b7755d32a60c495902a48c26c58a3a
+Filename: pool/main/m/minios-session-manager/minios-session-manager_3.0.2_all.deb
+Size: 67076
+SHA256: 5c090db20ef024a445ec158169a351479660f8b9e501693de54e5574b5de2e6b
+SHA1: 9a5d502b6fb7678ff33ff11a227020f6895aef83
+MD5sum: 93f2d2d78f383b0aa871105083b71683
 Description: graphical session manager for MiniOS
  MiniOS Session Manager is the GTK frontend for the minios-session backend.
  It provides graphical workflows for viewing, creating, activating, deleting,
@@ -2098,23 +2099,23 @@ Description: MiniOS integration for the Thunar file manager
  minios-tools and keeps the user's existing Thunar custom actions intact.
 
 Package: minios-tools
-Version: 1.10.0
+Version: 1.11.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 656
-Depends: bash (>= 4.4), coreutils (>= 8.28), e2fsprogs, gettext-base (>= 0.19), grep (>= 3.1), sed (>= 4.4), mawk (>= 1.3), python3 (>= 3.6), squashfs-tools (>= 1:4.3-6ubuntu0.18.04.4+minios1), util-linux (>= 2.31), minios-dpkg-state (>= 12.0.1)
+Installed-Size: 696
+Depends: bash (>= 4.4), coreutils (>= 8.28), e2fsprogs, gettext-base (>= 0.19), grep (>= 3.1), sed (>= 4.4), mawk (>= 1.3), python3 (>= 3.6), squashfs-tools (>= 1:4.3-6ubuntu0.18.04.4+minios1), util-linux (>= 2.31)
 Recommends: x11-xserver-utils, xfce4-settings, procps
 Suggests: polkitd | policykit-1, pkexec | policykit-1
-Breaks: minios-live-config (<< 12.0.0)
+Breaks: minios-dpkg-state (<< 12.0.1)
 Provides: minios-data-path
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-tools/minios-tools_1.10.0_all.deb
-Size: 125584
-SHA256: 4910ecd28abe4020657b62d432603cebe957a4b1aa650829f716b5b673e3d999
-SHA1: 81d1ab4af58979f06a2dd71ed29eff4388735d8f
-MD5sum: 5cd473df2bbf93d856c91495c9cade54
+Filename: pool/main/m/minios-tools/minios-tools_1.11.0_all.deb
+Size: 133752
+SHA256: ab6b0358adfa8f3028f863783f62ee1135e5fb2e4533d0c8318ab7ead147a116
+SHA1: 0b72f3eee77b38b332948ab5783997d24501c860
+MD5sum: c20fa7a86c76bab901443ddc43bdd61a
 Description: MiniOS Linux tools.
  MiniOS Tools is a set of utilities designed to make MiniOS work.
  They include utilities for booting the system as well as
