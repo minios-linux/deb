@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: minios-installer
 Binary: minios-deploy, minios-native-dracut, minios-installer
 Architecture: all
-Version: 3.10.1
+Version: 3.10.2
 Maintainer: crims0n <crims0n@minios.dev>
 Homepage: https://minios.dev
 Standards-Version: 4.1.3
@@ -12,8 +12,8 @@ Package-List:
  minios-installer deb utils optional arch=all
  minios-native-dracut deb utils optional arch=all
 Checksums-Sha1:
- 25f25f5adfdce7788bf1ec4f4e8e4b4c6a3f9d8e 409788 minios-installer_3.10.1.tar.xz
+ 95d3a98828ef5fcc8d741624fe1a6aeb56da8f18 410012 minios-installer_3.10.2.tar.xz
 Checksums-Sha256:
- 1eeb27e2069c79f5fa3c9c33411b07a9cc3ac6f67fa7ecab325669a5b3b45aaf 409788 minios-installer_3.10.1.tar.xz
+ d48c403d4d6107d9b1427c31e6a483d715186e4f2db38c8e5ba7f1ff0a022e1f 410012 minios-installer_3.10.2.tar.xz
 Files:
- 0fbaf521b5e2cd428213520a89a0e8c8 409788 minios-installer_3.10.1.tar.xz
+ bcf83fa6ebb4d7b83e9902889dcce542 410012 minios-installer_3.10.2.tar.xz
