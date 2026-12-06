@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: flux-tools
 Binary: flux-tools
 Architecture: all
-Version: 2.2.3
+Version: 2.2.4
 Maintainer: crims0n <crims0n@minios.dev>
 Homepage: https://minios.dev
 Standards-Version: 4.1.3
@@ -10,8 +10,8 @@ Build-Depends: debhelper (>= 11), gettext, desktop-file-utils
 Package-List:
  flux-tools deb utils optional arch=all
 Checksums-Sha1:
- 2cec1143c4d3eea8f5fcc82793769fe2326678d4 67960 flux-tools_2.2.3.tar.xz
+ bb55a2a2c780ded5ba3b62bd8baf6796f87057e6 68424 flux-tools_2.2.4.tar.xz
 Checksums-Sha256:
- 2f03cb42fbb4a46084007de76002a2e75898e8bc5a3f713d2a02f6b88b519ecc 67960 flux-tools_2.2.3.tar.xz
+ 4d13516a8251a0c71e785f85a07d20f06c85d0c25de301fea8a50c4294bc6e33 68424 flux-tools_2.2.4.tar.xz
 Files:
- cd3014776c3c21f8ea76e92232df4e63 67960 flux-tools_2.2.3.tar.xz
+ ab6f6423f917928ca842f89478400ce3 68424 flux-tools_2.2.4.tar.xz

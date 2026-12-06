@@ -390,21 +390,21 @@ Description: Web UI for Flowgate
  Provides a graphical interface for the flowgate CLI tool.
 
 Package: flux-tools
-Version: 2.2.3
+Version: 2.2.4
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 227
+Installed-Size: 229
 Depends: bash (>= 4.4), gettext-base, desktop-file-utils, libglib2.0-bin (>= 2.67.2) | libgtk-3-bin, pkexec | policykit-1
 Recommends: gtkask, xlunch (>= 5.10.6-0minios2)
 Breaks: xlunch (<< 5.10.6-0minios2)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/f/flux-tools/flux-tools_2.2.3_all.deb
-Size: 57456
-SHA256: 86654c720129248cf7798f89eeb7217e3c7d031f08994fcd3fd0f7b7108df427
-SHA1: 2000a42b9ff429b1f5101504756cbbffebf8951d
-MD5sum: 5a64069f37898f7d189b7cc72e484336
+Filename: pool/main/f/flux-tools/flux-tools_2.2.4_all.deb
+Size: 57800
+SHA256: e780b990a856f2d8090ff5d3140b4b9b387b9e97ff98c906165eab3fcd714f67
+SHA1: ba3bb0a434798b81250a4038fb7c595cc7cfd3fb
+MD5sum: be60b08424f636d1989c18819e08704d
 Description: Flux Tools for Fluxbox in MiniOS Linux.
  Flux Tools is a set of utilities designed to be used
  with Fluxbox for ease of use.
@@ -1514,11 +1514,11 @@ Description: MiniOS Linux configuration utility.
 
 Package: minios-deploy
 Source: minios-installer
-Version: 3.10.0
+Version: 3.10.1
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 1597
-Depends: python3 (>= 3.6), python3-dataclasses (>= 0.8-1minios2) | python3 (>= 3.7), parted, e2fsprogs, dosfstools, btrfs-progs, fdisk, mount, ntfs-3g, efibootmgr, minios-native-dracut (= 3.10.0) | linux-initramfs-tool, openssl | whois, python3-minios-security (>= 1.0.1), udev | eudev, util-linux (>= 2.31)
+Installed-Size: 1596
+Depends: python3 (>= 3.6), python3-dataclasses (>= 0.8-1minios2) | python3 (>= 3.7), parted, e2fsprogs, dosfstools, btrfs-progs, fdisk, mount, ntfs-3g, efibootmgr, minios-native-dracut (= 3.10.1) | linux-initramfs-tool, openssl | whois, python3-minios-security (>= 1.0.1), udev | eudev, util-linux (>= 2.31)
 Recommends: minios-live-config (>= 11.0.5.15), user-setup
 Suggests: minios-session (>= 2.2.0), extlinux, minios-dpkg-state (>= 12.0.0)
 Breaks: minios-installer (<< 3.1.0)
@@ -1526,11 +1526,11 @@ Replaces: minios-installer (<< 3.1.0)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-deploy_3.10.0_all.deb
-Size: 281860
-SHA256: 1933f58ed148c5f88fa0e6f659c3b1763cb1d82aee49af672d41b4238cf88cda
-SHA1: 37f9b54bc09ec65d64851388a9dd2c84277660e0
-MD5sum: 0c3d5f073800d90147750199139d72b8
+Filename: pool/main/m/minios-installer/minios-deploy_3.10.1_all.deb
+Size: 281912
+SHA256: 9cdad0e66e0eaddcee191d4587c804b6b020c81ee1bec1132d39da8a29345771
+SHA1: 54be8b199d5d769bc4552b75fcf0f0bcfdc55747
+MD5sum: a524bd4fb6e1d660e8fcdf04dd76a7d3
 Description: command-line MiniOS deployment backend
  minios-deploy provides disk discovery, installation planning, and live or
  native MiniOS deployment without a graphical interface. It is the backend
@@ -1695,19 +1695,19 @@ Description: MiniOS image composition backend (minios-image-compose)
  workspace.
 
 Package: minios-installer
-Version: 3.10.0
+Version: 3.10.1
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 334
-Depends: minios-deploy (= 3.10.0), polkitd | policykit-1, pkexec | policykit-1, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-pango-1.0, gir1.2-udisks-2.0, python3-minios-gui (>= 1.4.1), python3-minios-security (>= 1.0.1)
+Depends: minios-deploy (= 3.10.1), polkitd | policykit-1, pkexec | policykit-1, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-pango-1.0, gir1.2-udisks-2.0, python3-minios-gui (>= 1.4.1), python3-minios-security (>= 1.0.1)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-installer_3.10.0_all.deb
-Size: 88136
-SHA256: c92c00caaadba54d18e9d0e9e59461119bcc0debe90a85e01a098c9dda84d7e0
-SHA1: a8d1221bc748fe5f0ff6ffd39059c24f3e899efb
-MD5sum: e69319967caa96b546d371b8d9be61f0
+Filename: pool/main/m/minios-installer/minios-installer_3.10.1_all.deb
+Size: 88196
+SHA256: 66c42eb295a78f666b415889f2726158374ba4bb50d36ec1f1a31a52db2b4b02
+SHA1: 6ceffdf5dfe49e7128cf7ec473fcd1fcd6950f9f
+MD5sum: 1dfa89027212e7918a2a100a35068fbf
 Description: graphical MiniOS installation utility
  MiniOS Installer is the GTK frontend for minios-deploy. It provides guided
  live and native installation workflows while the deployment engine remains
@@ -1905,7 +1905,7 @@ Description: GTK interface for MiniOS module composition
 
 Package: minios-native-dracut
 Source: minios-installer
-Version: 3.10.0
+Version: 3.10.1
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 24
@@ -1915,11 +1915,11 @@ Provides: linux-initramfs-tool
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-native-dracut_3.10.0_all.deb
-Size: 11084
-SHA256: 3a7433e0a435c7282e27ba3ee6e2d314571634d168ce87e9460c0843c283f2a2
-SHA1: 3480a8dd7708b7803831f7df7bf892779a31c01a
-MD5sum: 801963ede36b840fac45aed66e6c0bdf
+Filename: pool/main/m/minios-installer/minios-native-dracut_3.10.1_all.deb
+Size: 11156
+SHA256: 63fc530e9444b56f811c39d2f400bb1f8cac432f58432ba36e279379820652d0
+SHA1: efedd2c8ce23cf22592c75fcd08d7dfea7835766
+MD5sum: a55169bd71ebbe101b3d91cad08b5d09
 Description: native initramfs integration for MiniOS
  minios-native-dracut keeps dracut-core available on images that use either
  dracut-mos or livekit-mos and provides native kernel update hooks. The hooks
