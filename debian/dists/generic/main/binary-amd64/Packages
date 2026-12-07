@@ -2049,7 +2049,7 @@ Description: MiniOS integration for the Thunar file manager
  minios-tools and keeps the user's existing Thunar custom actions intact.
 
 Package: minios-tools
-Version: 1.11.0
+Version: 1.11.1
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 696
@@ -2061,11 +2061,11 @@ Provides: minios-data-path
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-tools/minios-tools_1.11.0_all.deb
-Size: 133752
-SHA256: ab6b0358adfa8f3028f863783f62ee1135e5fb2e4533d0c8318ab7ead147a116
-SHA1: 0b72f3eee77b38b332948ab5783997d24501c860
-MD5sum: c20fa7a86c76bab901443ddc43bdd61a
+Filename: pool/main/m/minios-tools/minios-tools_1.11.1_all.deb
+Size: 133804
+SHA256: 0ba4bf08c97f0471cb01dbfe0b46732b2a95bd95e7c59163df9208426cb19de6
+SHA1: 26fd451f8901aa25c9e0271774553cfe624246ae
+MD5sum: 39182a9278f1492f15943b0cd20c7d4d
 Description: MiniOS Linux tools.
  MiniOS Tools is a set of utilities designed to make MiniOS work.
  They include utilities for booting the system as well as

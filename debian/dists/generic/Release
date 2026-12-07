@@ -1,23 +1,23 @@
 Origin: Debian
 Label: MiniOS Repository
 Codename: generic
-Date: Sun, 06 Dec 2026 15:36:04 UTC
+Date: Mon, 07 Dec 2026 09:42:43 UTC
 Architectures: i386 amd64
 Components: main contrib non-free
 Description: MiniOS Repository
 MD5Sum:
- ae7fc97718d279e2d85c8149be264b84 118437 main/binary-i386/Packages
- 6ac8cc873d4b620be758cbe8e2334aaa 34439 main/binary-i386/Packages.gz
+ c083aca515272d74b664536343aade94 118437 main/binary-i386/Packages
+ c0ee62b0a50d506a48b31c6a33233a00 34443 main/binary-i386/Packages.gz
  ab575fca94e2f86e7a3dd03ecbf742c7 106 main/binary-i386/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/debian-installer/binary-i386/Packages
  7029066c27ac6f5ef18d660d5741979a 20 main/debian-installer/binary-i386/Packages.gz
- 3e3924cab5e7561ba762f83a741ad653 126250 main/binary-amd64/Packages
- 6adbaae7f593d7d93e07781d72f28448 38297 main/binary-amd64/Packages.gz
+ 8e05d5bc42f95cf720dd4875001bbcfb 126250 main/binary-amd64/Packages
+ e639489c957d00c0e4ef13b8000627a5 38299 main/binary-amd64/Packages.gz
  edbd8193fa5f1a5660dd2a3817d6432f 107 main/binary-amd64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/debian-installer/binary-amd64/Packages
  7029066c27ac6f5ef18d660d5741979a 20 main/debian-installer/binary-amd64/Packages.gz
- 22cd44a0c60440d746be0c304e3376d0 78935 main/source/Sources
- 7c4056125899cc1fc19f827fe0bde63f 22687 main/source/Sources.gz
+ c8cd3f79d661b57870858851348db189 78935 main/source/Sources
+ 472bb5ee6e7a18370051a1be59cbdb5d 22693 main/source/Sources.gz
  a8ab8dabdc3151f8d5e28d6b5b931b20 108 main/source/Release
  8344ed3ef89bdcf0ff9db1d4a63b33ef 10574 contrib/binary-i386/Packages
  3e63dd309e0445c54dcf92160cbc1069 3016 contrib/binary-i386/Packages.gz
@@ -46,18 +46,18 @@ MD5Sum:
  c2be92e663f530c0a88765e9813b1677 669 non-free/source/Sources.gz
  9def767867cbd04623e49f8a346b9548 112 non-free/source/Release
 SHA1:
- a274d83fb78d6aed14b5100618ae031343898e22 118437 main/binary-i386/Packages
- 6035082afca7fa653898be5bf899262a7de80132 34439 main/binary-i386/Packages.gz
+ 5789e0dbe2bf3a8eb727646b3fa02052ec7e6081 118437 main/binary-i386/Packages
+ 7e7ba3a1d4b1b8479d21edb6c8d515cdf56d9096 34443 main/binary-i386/Packages.gz
  7412117ef780c7a30d5b6164eed65b5be92b85d2 106 main/binary-i386/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/debian-installer/binary-i386/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/debian-installer/binary-i386/Packages.gz
- a822d2a13397f87a1db3d52720a19f7d2a30f293 126250 main/binary-amd64/Packages
- be3441efcb0082d628efbca27a458da01a265676 38297 main/binary-amd64/Packages.gz
+ 62ad2d72adc4169df96d083d1ec3f8c3b6dfa01b 126250 main/binary-amd64/Packages
+ 49cfcd71600470520179abc8a9cc7794d6b1d94d 38299 main/binary-amd64/Packages.gz
  74d79c8d595eeb90b09dae5813c6fd1224f63fdb 107 main/binary-amd64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/debian-installer/binary-amd64/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/debian-installer/binary-amd64/Packages.gz
- 4a6ed4f8739fb61cef76027e1632358e427b0366 78935 main/source/Sources
- bd4bface75138b6437e68a9e641839b7d2a466bc 22687 main/source/Sources.gz
+ 604dff887ce5538fc8dae100a6ff784577c97315 78935 main/source/Sources
+ 543d8a81bba831f1626997c7a37251068bd5b0fa 22693 main/source/Sources.gz
  003e2b354e384bf230bf7b85e8d0d28d0277f788 108 main/source/Release
  3efb3e4b0ac3d97e443c23ceda76ce626e6a7cc8 10574 contrib/binary-i386/Packages
  f530f54d2636613a48b2fafb6b5ae045c659768b 3016 contrib/binary-i386/Packages.gz
@@ -86,18 +86,18 @@ SHA1:
  a44f0a60603ff277c5b92c2d7ae17cfcc9b89285 669 non-free/source/Sources.gz
  49d9d412fc06d2c77dbf4aadb788853849f3ed79 112 non-free/source/Release
 SHA256:
- 93eb1d601ca7a8e06c21c1c41142912ff3e0941696cf3a7edea0ab61ceef638f 118437 main/binary-i386/Packages
- 4cc446d564803a7c1b50a13d1f1238a0ee82a89c6ca523083f20535f93113c81 34439 main/binary-i386/Packages.gz
+ beb6bcfbe91410f53b397403766932687cfd3ab5942ca846fc48e6911efeab36 118437 main/binary-i386/Packages
+ 02c6d36f03654961251631454136652c4db4127e524088f080ab6f21ae1ab763 34443 main/binary-i386/Packages.gz
  1356e5d86abf576c00b743bf45a446c927a75650bfe2f6b17d299bd3a1caf14b 106 main/binary-i386/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/debian-installer/binary-i386/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/debian-installer/binary-i386/Packages.gz
- 3248b15f9f518bf2d7d362f08086fd42cb320c6a27eb23124cd2e93a59fd8764 126250 main/binary-amd64/Packages
- d6af5b772d5ec67574f102780d60ca3a328fb485ef66ca40735bb5cf44f1bb1c 38297 main/binary-amd64/Packages.gz
+ 7ffe2307a28b6c153374daf6ab1f240a4458b1087e5681388078903c384d0d6e 126250 main/binary-amd64/Packages
+ 5b10f61eadb5351ec774b9ee37ca0773dc5fcd85c961f8adffa24e274e88755c 38299 main/binary-amd64/Packages.gz
  a05bcef68fb12d11e6fb953b52ee6be122baee819cc83729e24b6e60084fa6c1 107 main/binary-amd64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/debian-installer/binary-amd64/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/debian-installer/binary-amd64/Packages.gz
- 769193c5e2fe033951c0be881338afcfa8166d757cc9387d4780741126a8ff14 78935 main/source/Sources
- ae31a7b65def5078a7fa9ab55e68d50a8aafd60ab37d6bcc06b2876ee4dbdb1a 22687 main/source/Sources.gz
+ cca4d129c3366e74e531f1ea7149147aeb5d96f540fcde6f52cad33cf4773445 78935 main/source/Sources
+ 3e78938bb2872b9193fc7225820d0967291383c85118529ba635ea20bac19ed0 22693 main/source/Sources.gz
  55f4e363a243dd2d5ac6011e4b35387ac7834ac555c7e57347d036cb0447ac23 108 main/source/Release
  a8372fd871df7fbda4c8ad7a342ea85d76e4aa3ae6d93b3c5880b08d6c114cf1 10574 contrib/binary-i386/Packages
  567e8f4d657cbc8fa1af760930f7c89951fb3909eb7cd2a5ea70841175b069dd 3016 contrib/binary-i386/Packages.gz
