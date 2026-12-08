@@ -2,7 +2,7 @@ Format: 3.0 (native)
 Source: minios-tools
 Binary: minios-tools
 Architecture: all
-Version: 1.11.1
+Version: 1.11.2
 Maintainer: crims0n <crims0n@minios.dev>
 Homepage: https://minios.dev
 Standards-Version: 4.1.3
@@ -10,8 +10,8 @@ Build-Depends: attr, bats, debhelper (>= 11), gettext, pandoc, python3 (>= 3.6),
 Package-List:
  minios-tools deb utils optional arch=all
 Checksums-Sha1:
- 7d828d1787e784d200f050898195f92a9910cf36 160252 minios-tools_1.11.1.tar.xz
+ b2113f8bcf81c9049a17934abf0b1de2e5652189 161576 minios-tools_1.11.2.tar.xz
 Checksums-Sha256:
- 2c68bcc2ea85a512eddba00444c0d4213b520b3ad08d29fe36c9b0bcb95daa57 160252 minios-tools_1.11.1.tar.xz
+ 50422aa3dd444624850ca7a5e2b25cc1ad78c0cff5689dd88e27641b5cede209 161576 minios-tools_1.11.2.tar.xz
 Files:
- d3246f57568449d03746566739ca084f 160252 minios-tools_1.11.1.tar.xz
+ 728e54eb5c5abdd87973e7e96cfb1abf 161576 minios-tools_1.11.2.tar.xz

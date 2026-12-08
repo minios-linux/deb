@@ -1611,7 +1611,7 @@ Description: command-line MiniOS deployment backend
 
 Package: minios-dpkg-state
 Source: minios-live-config
-Version: 12.1.0
+Version: 12.2.0
 Architecture: i386
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 70
@@ -1619,11 +1619,11 @@ Depends: libc6 (>= 2.4), libglib2.0-0 (>= 2.43.2)
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: admin
-Filename: pool/main/m/minios-live-config/minios-dpkg-state_12.1.0_i386.deb
-Size: 42632
-SHA256: 0a568937f53a2af1ec8b65ee6416431850c748a61bf7b6476b6c58c109077a02
-SHA1: 151cdd1ace2f603771f6c9f08bd56fa21d56b28c
-MD5sum: 68d9f9e1afc6f7e0a3dec20152cce436
+Filename: pool/main/m/minios-live-config/minios-dpkg-state_12.2.0_i386.deb
+Size: 42900
+SHA256: 0a5f8c6d58a2bc4c66a045a1376ec3a6f90f2fb9f4f4163922f8baeb1a050579
+SHA1: 0b5a8b2e45322f187feb3d04365b93f3501780ad
+MD5sum: e537a3d5d1f10f1612b04855b2c0ed01
 Description: module package-state decomposition and assembly for MiniOS
  Exports package-state changes as validated per-record module metadata and
  assembles ordinary dpkg status files. Provides build-root preparation and
@@ -1831,10 +1831,10 @@ Description: graphical kernel manager for MiniOS
  behind the standalone CLI interface.
 
 Package: minios-live-config
-Version: 12.1.0
+Version: 12.2.0
 Architecture: i386
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 297
+Installed-Size: 311
 Depends: minios-live-config-systemd | minios-live-config-sysvinit | minios-live-config-backend, bash (>= 4.0), util-linux, libc6 (>= 2.4), libglib2.0-0 (>= 2.43.2)
 Recommends: iproute2 | iproute, minios-data-path, keyboard-configuration, minios-live-config-doc, locales | locales-all, sudo, user-setup
 Suggests: pciutils, minios-dpkg-state, wget, shared-mime-info, gdk-pixbuf2.0-bin, libgtk-3-bin, glib-2.0-bin, desktop-file-utils, xfonts-utils, fontconfig
@@ -1842,11 +1842,11 @@ Conflicts: live-config
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: misc
-Filename: pool/main/m/minios-live-config/minios-live-config_12.1.0_i386.deb
-Size: 77324
-SHA256: f04c478ce8b26b091643220fa00a1f31ca5cb2af9ff663c502d3e86d6475e1ed
-SHA1: 9ca6373e860b848e7a45bfe3f16e6f50c4ada3e7
-MD5sum: d0284ac91b1e61aa4a3a7c4d80da9714
+Filename: pool/main/m/minios-live-config/minios-live-config_12.2.0_i386.deb
+Size: 81284
+SHA256: 67bbad93cf62b7dd625d9e3c214538b5d820acf31859b8a1c2a84af4e0fa93cb
+SHA1: ffe92225130e181f0b89b34d1fe87e86c7c932e1
+MD5sum: 7453d9b74614cfbcb85c26531f9ae6b6
 Description: Live System Configuration Components
  The Debian Live project maintains the components to build Debian based Live
  systems and the official Debian Live images themselves.
@@ -1859,7 +1859,7 @@ Description: Live System Configuration Components
 
 Package: minios-live-config-doc
 Source: minios-live-config
-Version: 12.1.0
+Version: 12.2.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 193
@@ -1868,11 +1868,11 @@ Multi-Arch: foreign
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: doc
-Filename: pool/main/m/minios-live-config/minios-live-config-doc_12.1.0_all.deb
-Size: 141472
-SHA256: 335b2e4590f6bf43426f1a0160208f4df5a69356ac7ff3a9689737e04be3bea9
-SHA1: 38cc4dbb3bc049dd30008a853f4be37e8ec70653
-MD5sum: beffa7ff525b77aeaf9555df30511a15
+Filename: pool/main/m/minios-live-config/minios-live-config-doc_12.2.0_all.deb
+Size: 141780
+SHA256: 579775566e75a3108b29abb51407c80623a27cf1276e0a5be57bed5fbada1b60
+SHA1: 9e6d8880ec2c95142af6f6637898e998ce17ba13
+MD5sum: 555ffff7f97ea561f0ee9626640a598d
 Description: Live System Configuration Components (documentation)
  live-config contains the components that configure a live system during the
  boot process (late userspace).
@@ -1881,7 +1881,7 @@ Description: Live System Configuration Components (documentation)
 
 Package: minios-live-config-systemd
 Source: minios-live-config
-Version: 12.1.0
+Version: 12.2.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 45
@@ -1893,11 +1893,11 @@ Provides: live-config-backend, minios-live-config-backend
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: misc
-Filename: pool/main/m/minios-live-config/minios-live-config-systemd_12.1.0_all.deb
-Size: 28060
-SHA256: 317b0e4e343e966cc0b08ad6454bf83dfc1a6ec27a738b4d39566ec38583198e
-SHA1: f935daa3538027799ae1081fbe764e56da59bc15
-MD5sum: 76243a962be1fd91c0490bad85e3e3b3
+Filename: pool/main/m/minios-live-config/minios-live-config-systemd_12.2.0_all.deb
+Size: 28352
+SHA256: f16f22a16e015e73bb6f947e4c3574fa809d9b185ded9ca6d921418e41f24cbb
+SHA1: 4a6f50af110c717a287cd5670fcb2b2ba8c0fb2f
+MD5sum: 8094195a271954cbf99d4e781dbfb296
 Description: Live System Configuration Components (systemd backend)
  The Debian Live project maintains the components to build Debian based Live
  systems and the official Debian Live images themselves.
@@ -1909,7 +1909,7 @@ Description: Live System Configuration Components (systemd backend)
 
 Package: minios-live-config-sysvinit
 Source: minios-live-config
-Version: 12.1.0
+Version: 12.2.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 52
@@ -1920,11 +1920,11 @@ Provides: live-config-backend, minios-live-config-backend
 Homepage: https://github.com/minios-linux/minios-live-config
 Priority: optional
 Section: misc
-Filename: pool/main/m/minios-live-config/minios-live-config-sysvinit_12.1.0_all.deb
-Size: 29076
-SHA256: 3e051b087c44812178b2942af5327a370fc644404f7d7758e866133c08168434
-SHA1: bada924868443c5f193c95ce2339aabc3ab91eac
-MD5sum: 0acc6eaead1926e6616d8b0d9aeac393
+Filename: pool/main/m/minios-live-config/minios-live-config-sysvinit_12.2.0_all.deb
+Size: 29368
+SHA256: 27c28d657b8ec9619fb1eeef69582ff554aed16baed9afd59cca2373c240e891
+SHA1: 77256bcb1496745776c1f821582737df47744a2d
+MD5sum: 0129f6f7e4ac491fb05c74ee32650865
 Description: Live System Configuration Components (sysvinit backend)
  The Debian Live project maintains the components to build Debian based Live
  systems and the official Debian Live images themselves.
@@ -2099,10 +2099,10 @@ Description: MiniOS integration for the Thunar file manager
  minios-tools and keeps the user's existing Thunar custom actions intact.
 
 Package: minios-tools
-Version: 1.11.1
+Version: 1.11.2
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 696
+Installed-Size: 699
 Depends: bash (>= 4.4), coreutils (>= 8.28), e2fsprogs, gettext-base (>= 0.19), grep (>= 3.1), sed (>= 4.4), mawk (>= 1.3), python3 (>= 3.6), squashfs-tools (>= 1:4.3-6ubuntu0.18.04.4+minios1), util-linux (>= 2.31)
 Recommends: x11-xserver-utils, xfce4-settings, procps
 Suggests: polkitd | policykit-1, pkexec | policykit-1
@@ -2111,11 +2111,11 @@ Provides: minios-data-path
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-tools/minios-tools_1.11.1_all.deb
-Size: 133804
-SHA256: 0ba4bf08c97f0471cb01dbfe0b46732b2a95bd95e7c59163df9208426cb19de6
-SHA1: 26fd451f8901aa25c9e0271774553cfe624246ae
-MD5sum: 39182a9278f1492f15943b0cd20c7d4d
+Filename: pool/main/m/minios-tools/minios-tools_1.11.2_all.deb
+Size: 134796
+SHA256: c7a2810e3c6228fe0448f7b4e0a5d3485f2cc8993b4caa4a85763b181df964af
+SHA1: 313d74293fe66f6307d3e99fc995476278c83c87
+MD5sum: c3ba210e71820431272c210838993813
 Description: MiniOS Linux tools.
  MiniOS Tools is a set of utilities designed to make MiniOS work.
  They include utilities for booting the system as well as
