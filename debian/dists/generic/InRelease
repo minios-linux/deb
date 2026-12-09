@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: Debian
 Label: MiniOS Repository
 Codename: generic
-Date: Tue, 08 Dec 2026 12:31:45 UTC
+Date: Wed, 09 Dec 2026 09:01:45 UTC
 Architectures: i386 amd64
 Components: main contrib non-free
 Description: MiniOS Repository
@@ -130,15 +130,15 @@ SHA256:
  7eabbab99b183aeed0aff3b9ae608ea2803a37d9676dd93e87b9b0cf304db751 112 non-free/source/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEIik85QmbxWE2CLDH7CDxjGi2L2wFAmsX+LEACgkQ7CDxjGi2
-L2zkBAv+O/o2yLIYZSVn2m68Tbzn9zdQI9YDoAI1qHp83zQ2nxyk9qtPGsQ+PtNK
-E2kdqvAy9Nl4Ud92EUExytTNkPHW2hm808NHXdklD47vpxboWBHjsCm/UfVYMkjC
-rjeLqvvtwwMduky6Rkf7pDXhmX3EQ7mMvjbjFvkbkGacE4VmlQSxN6+RfW39IrOA
-NmzU/mEO7+XflC+ecX5+GLeTruk1owiH9vUUdlxpH7xuyrG5Td02hSj35a7emnh7
-4NrKiGb7JPVcXXfaYPgmoGkyiIrfqzIS5j6nQixTACeosmrWfF/gjZciDL+oEfrJ
-qfnAPeKlQv5KzZSHBqPKpXV7hmDl3y5FdRmAQ9YIO6h/7/S58wXfGKzj49a/pHvR
-jgvF+TFQIN46/IER1/8ILeF9LyfhoU9J/VDyf7Fd7qrcDDxJflsuG9qmXhnwmFzK
-zuuVMH9fatBoYjeoGBKEeT7OQs6SVEIiYK0gCe03NB0bDtgl285v0vdC2zDJaTgl
-ueRw5kbz
-=tVNu
+iQGzBAEBCgAdFiEEIik85QmbxWE2CLDH7CDxjGi2L2wFAmsZGPkACgkQ7CDxjGi2
+L2zqGwv/ZQfikwup/qUw8BXgZwsX/8v+gg8Acz0vU/Q+vZJhVp3XJ9B67toEQC/D
+CFQTslMN4lGUQwib3l/6xmhaRWZTBqY970u0vDdPRSPgwwMeqrRzSj4rzTKa9pIj
+hT2FH8puodgrLU1Jjtn2ynjsnl1DLxUfx/YHWb6jzJlCDCQ14OLxs9tXJi/Ddu3e
+Bl3/Y7vFr8s7tQpkRLoprS8fJtMW7Q/MngL9tSsXcemwO1Tg18w9CZjGxQQXSkw1
+ZXnlKrMT1m5tERwj3bOa/9TXzUbUHoassMlx/E9cD96ZbTLzz8x+vPbuzXyoJMaZ
+V0sazgnTx1mgYVzfnapDpR4B5k08lSXT1yVoAhch0QnWJqXStq3uvq+1i+GX+vcZ
+BA5byYZr74XWCqfGtAxOuQW11FbqsNY+snXBJ3faaR6/+ufHoaAR0tWwfBiTw5bO
+9f79pEIeJktRINhRBax8c6rvMNOgSn0WohUVfzVeorkKm1fPMhSe3vThUBdypxvZ
+B/6oo4BH
+=PVrb
 -----END PGP SIGNATURE-----

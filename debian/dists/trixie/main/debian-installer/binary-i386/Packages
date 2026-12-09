@@ -19,3 +19,21 @@ Description: Utilities for configuring and using ALSA (udeb)
  .
  ALSA is the Advanced Linux Sound Architecture.
 
+Package: libpciaccess0-udeb
+Source: libpciaccess
+Version: 0.17-3.1minios1
+Architecture: i386
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 51
+Depends: libc6-udeb (>= 2.41), zlib1g-udeb (>= 1:1.2.3.3.dfsg-1)
+Suggests: pciutils
+Priority: optional
+Section: debian-installer
+Filename: pool/main/libp/libpciaccess/libpciaccess0-udeb_0.17-3.1minios1_i386.udeb
+Size: 16592
+SHA256: 79a30b5b158f0bf9c1759d298747abae7112322f160ad5152cdc240b2b5bd19d
+SHA1: 7ca24e085b19dfc89f7f39fcedfecfec3a294401
+MD5sum: 4608f0c30eb23761d88c287b02bbf0e0
+Description: Generic PCI access library for X
+ This is a udeb, or a microdeb, for the debian-installer.
+

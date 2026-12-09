@@ -87,6 +87,66 @@ MD5sum: 84337a71f58574a7c3c8d2ffbad498c6
 Description: debug symbols for dynfilefs
 Build-Ids: 920befe5fb1b5a2dc07d7b797cc9e4eb7bc3a49e 9d39fe51001ae05f908eb354b663366d6fc33122
 
+Package: libpciaccess-dev
+Source: libpciaccess
+Version: 0.17-3.1minios1
+Architecture: i386
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 126
+Depends: libpciaccess0 (= 0.17-3.1minios1)
+Multi-Arch: same
+Priority: optional
+Section: libdevel
+Filename: pool/main/libp/libpciaccess/libpciaccess-dev_0.17-3.1minios1_i386.deb
+Size: 58184
+SHA256: ddb1338d99c1480a782696123ceca6ef52777a199502c3828aff9ce90c0c085e
+SHA1: d9ba6fe22934c86afd33edb3dce6319051ee1c26
+MD5sum: e8cae29dc99c306a5fcb6a08f522911d
+Description: Generic PCI access library for X - development files
+ Provides functionality for X to access the PCI bus and devices
+ in a platform-independent way.
+ .
+ This package contains the development files for libpciaccess.
+
+Package: libpciaccess0
+Source: libpciaccess
+Version: 0.17-3.1minios1
+Architecture: i386
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 99
+Depends: libc6 (>= 2.38), zlib1g (>= 1:1.2.3.4)
+Suggests: pciutils
+Multi-Arch: same
+Priority: optional
+Section: libs
+Filename: pool/main/libp/libpciaccess/libpciaccess0_0.17-3.1minios1_i386.deb
+Size: 53732
+SHA256: 05104612407c41f0a3b1f7c30568d6089a659101f2bd3fdf94129933f4414c7e
+SHA1: 8759bcab4fb471098e5022babee44b8c45dd677d
+MD5sum: b64412712cc8b5208a0fb9b90954bfd3
+Description: Generic PCI access library for X
+ Provides functionality for X to access the PCI bus and devices
+ in a platform-independent way.
+
+Package: libpciaccess0-dbgsym
+Source: libpciaccess
+Version: 0.17-3.1minios1
+Auto-Built-Package: debug-symbols
+Architecture: i386
+Maintainer: Debian X Strike Force <debian-x@lists.debian.org>
+Installed-Size: 53
+Depends: libpciaccess0 (= 0.17-3.1minios1)
+Multi-Arch: same
+Priority: optional
+Section: debug
+Filename: pool/main/libp/libpciaccess/libpciaccess0-dbgsym_0.17-3.1minios1_i386.deb
+Size: 38848
+SHA256: 02288256a55a6968ae95558baccd1f5d6b9beb8e268e575156cad47240a3f7cb
+SHA1: 7e3e2fbe651387e42f6fa438b0f64aed3073eeb7
+MD5sum: 005e82fae309669f8d7bf1ba487737d6
+Description: debug symbols for libpciaccess0
+Build-Ids: 10d9189be4ff2fbdd9c3b774dd55d45280b06209
+
 Package: lightdm-gtk-greeter-minios
 Version: 2.0.9-1minios1
 Architecture: i386
