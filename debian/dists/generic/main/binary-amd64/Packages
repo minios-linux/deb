@@ -1514,11 +1514,11 @@ Description: MiniOS Linux configuration utility.
 
 Package: minios-deploy
 Source: minios-installer
-Version: 3.10.2
+Version: 3.11.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 1597
-Depends: python3 (>= 3.6), python3-dataclasses (>= 0.8-1minios2) | python3 (>= 3.7), parted, e2fsprogs, dosfstools, btrfs-progs, fdisk, mount, ntfs-3g, efibootmgr, minios-native-dracut (= 3.10.2) | linux-initramfs-tool, openssl | whois, python3-minios-security (>= 1.0.1), udev | eudev, util-linux (>= 2.31)
+Installed-Size: 1628
+Depends: python3 (>= 3.6), python3-dataclasses (>= 0.8-1minios2) | python3 (>= 3.7), parted, e2fsprogs, dosfstools, btrfs-progs, fdisk, mount, ntfs-3g, efibootmgr, minios-native-dracut (= 3.11.0) | linux-initramfs-tool, openssl | whois, python3-minios-security (>= 1.0.1), udev | eudev, util-linux (>= 2.31)
 Recommends: minios-live-config (>= 11.0.5.15), user-setup
 Suggests: minios-session (>= 2.2.0), extlinux, minios-dpkg-state (>= 12.0.0)
 Breaks: minios-installer (<< 3.1.0)
@@ -1526,11 +1526,11 @@ Replaces: minios-installer (<< 3.1.0)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-deploy_3.10.2_all.deb
-Size: 282176
-SHA256: 9805987b68433d4823fed5da22c730d7b8284928a2c646b5345de6070b32a97f
-SHA1: aaa2dfbe1e9808e7696686129a446ec891434db8
-MD5sum: bcf537a7f3c13067b448949664340f4c
+Filename: pool/main/m/minios-installer/minios-deploy_3.11.0_all.deb
+Size: 285264
+SHA256: 1bf1609eea686b2d3f4db2989dffd5278fc0c15bddff12936ce01333b3d9b87c
+SHA1: fead724e743fd657d66a4b3f1de0a3b927c650f0
+MD5sum: 549530e86a294c08adb14c9db82cdfea
 Description: command-line MiniOS deployment backend
  minios-deploy provides disk discovery, installation planning, and live or
  native MiniOS deployment without a graphical interface. It is the backend
@@ -1695,19 +1695,19 @@ Description: MiniOS image composition backend (minios-image-compose)
  workspace.
 
 Package: minios-installer
-Version: 3.10.2
+Version: 3.11.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 334
-Depends: minios-deploy (= 3.10.2), polkitd | policykit-1, pkexec | policykit-1, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-pango-1.0, gir1.2-udisks-2.0, python3-minios-gui (>= 1.4.1), python3-minios-security (>= 1.0.1)
+Installed-Size: 333
+Depends: minios-deploy (= 3.11.0), polkitd | policykit-1, pkexec | policykit-1, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0, gir1.2-glib-2.0, gir1.2-pango-1.0, gir1.2-udisks-2.0, python3-minios-gui (>= 1.4.1), python3-minios-security (>= 1.0.1)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-installer_3.10.2_all.deb
-Size: 88256
-SHA256: f129030ca9ef50637d5e42fa088d9a87a8f58b2c345fe5b780e28332684e0a8b
-SHA1: 2ba60335b22827cd7f48c1e0833eedaa69699bc7
-MD5sum: 3b9c594b735e2352eec8b5d7032bf6c3
+Filename: pool/main/m/minios-installer/minios-installer_3.11.0_all.deb
+Size: 88284
+SHA256: e1baa82e6ec85f06692572119a43680c3385e9230f554117fce31f830dc20bff
+SHA1: 75265b28856532727bc6f74c1fe2a7eee9a6f51b
+MD5sum: 557ccd004ee89b56caeb0e70c826ceaa
 Description: graphical MiniOS installation utility
  MiniOS Installer is the GTK frontend for minios-deploy. It provides guided
  live and native installation workflows while the deployment engine remains
@@ -1905,7 +1905,7 @@ Description: GTK interface for MiniOS module composition
 
 Package: minios-native-dracut
 Source: minios-installer
-Version: 3.10.2
+Version: 3.11.0
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 24
@@ -1915,11 +1915,11 @@ Provides: linux-initramfs-tool
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-installer/minios-native-dracut_3.10.2_all.deb
-Size: 11220
-SHA256: 003f51f798c486e6b5a945acce91f3f86b7ab0364882d1ad9409e116abfef0f9
-SHA1: 864d2e6ae840c8d1b9ae036bb06287d571e1e999
-MD5sum: dfba39af685b00cffdc03199e0c3462d
+Filename: pool/main/m/minios-installer/minios-native-dracut_3.11.0_all.deb
+Size: 11364
+SHA256: 68c075d41795f072c8b06f7044cdd05967df8c62d748698c112fb52c0c4b3922
+SHA1: 2f4efcba6e256f5c9247b194613f1bf30aa48ba3
+MD5sum: c8351c87eb623d0c0da9b05d5a86ddea
 Description: native initramfs integration for MiniOS
  minios-native-dracut keeps dracut-core available on images that use either
  dracut-mos or livekit-mos and provides native kernel update hooks. The hooks
@@ -1969,19 +1969,19 @@ Description: graphical session manager for MiniOS
  exporting, importing, copying, converting, and cleaning up sessions.
 
 Package: minios-store
-Version: 1.3.2
+Version: 1.3.3
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 67
-Depends: minios-store-common (= 1.3.2), python3-websockets, python3-gi, python3-minios-gui (>= 1.4.0), gir1.2-gtk-3.0, xdg-utils, lsb-base (>= 3.0-6)
+Installed-Size: 68
+Depends: minios-store-common (= 1.3.3), python3-websockets, python3-gi, python3-minios-gui (>= 1.4.0), gir1.2-gtk-3.0, xdg-utils, lsb-base (>= 3.0-6)
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-store/minios-store_1.3.2_all.deb
-Size: 13920
-SHA256: 58c8d6349efb07d57a2014ca42956ebe9385c6a8e839a7239e02d6e3b7cf570c
-SHA1: d810b4d6a5dd79f1e463382ff218a75d99dacf2f
-MD5sum: 3fa87d7759113d3d8b709c21ba33f8e9
+Filename: pool/main/m/minios-store/minios-store_1.3.3_all.deb
+Size: 14104
+SHA256: c465184d8edf6e2b8d979c08af8a63064a6f689feb240509a2185cc8729901b2
+SHA1: baa709e1da2117e7e7f268ba484a46e9368805f0
+MD5sum: c2dca6d8b4a518680e855c34814b1611
 Description: MiniOS Store WebSocket daemon
  WebSocket daemon for the MiniOS Store. Listens on ws://127.0.0.1:8765
  and handles installation requests from the web interface at
@@ -1990,7 +1990,7 @@ Description: MiniOS Store WebSocket daemon
 
 Package: minios-store-common
 Source: minios-store
-Version: 1.3.2
+Version: 1.3.3
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 156
@@ -1998,11 +1998,11 @@ Depends: python3 (>= 3.6), squashfs-tools, minios-tools (>= 1.6.3), minios-data-
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-store/minios-store-common_1.3.2_all.deb
-Size: 23700
-SHA256: 4338fb7b62b4805c3a81b74189e8753a8840348585ff95e04f9684eeeefbc1e6
-SHA1: 82c0e9aaef64850d176a87186451a2094ed81b8f
-MD5sum: 3c435042f041208bb6292e00ddd19534
+Filename: pool/main/m/minios-store/minios-store-common_1.3.3_all.deb
+Size: 23772
+SHA256: 88455d5f1268f2a0736aeb5e3f344ee5f7d2ed3a744747b12214c019887d82af
+SHA1: 7ac410ea6d98072b73795fc35245b7b12667521a
+MD5sum: 6cb3882f1af8ea529f5096d847893a7e
 Description: MiniOS Store common library
  Shared Python library for the MiniOS Store backend components.
  Provides the installer engine, configuration, and logging modules
@@ -2010,19 +2010,19 @@ Description: MiniOS Store common library
 
 Package: minios-store-gui
 Source: minios-store
-Version: 1.3.2
+Version: 1.3.3
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 47
-Depends: minios-store-common (= 1.3.2), python3-gi, python3-minios-gui (>= 1.4.0), gir1.2-gtk-3.0, polkitd | policykit-1, pkexec | policykit-1, xdg-utils
+Depends: minios-store-common (= 1.3.3), python3-gi, python3-minios-gui (>= 1.4.0), gir1.2-gtk-3.0, polkitd | policykit-1, pkexec | policykit-1, xdg-utils
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-store/minios-store-gui_1.3.2_all.deb
-Size: 10996
-SHA256: 0c0dcf2bc28f2b06041e885f05f7cda46c3a63fe03fbaddf81e48f50d5895028
-SHA1: d1d304e0c949f546aea286fe59969a5ccecf2232
-MD5sum: 8a967bc6d917224186679c41399faf72
+Filename: pool/main/m/minios-store/minios-store-gui_1.3.3_all.deb
+Size: 11064
+SHA256: 49575bee80d036a9025cd698bd3d1afe3acf99e91563a8fdbb74d8b351648e05
+SHA1: 78293f5a33ef964c433a634f29a110909cc415ff
+MD5sum: 1ffe4280295f3efb603e566592db2632
 Description: MiniOS Store GTK3 graphical installer
  Standalone GTK3 graphical installer for the MiniOS Store. Handles
  minios-store:// URI scheme for installing applications directly from
@@ -2049,7 +2049,7 @@ Description: MiniOS integration for the Thunar file manager
  minios-tools and keeps the user's existing Thunar custom actions intact.
 
 Package: minios-tools
-Version: 1.11.2
+Version: 1.11.3
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
 Installed-Size: 699
@@ -2061,11 +2061,11 @@ Provides: minios-data-path
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-tools/minios-tools_1.11.2_all.deb
-Size: 134796
-SHA256: c7a2810e3c6228fe0448f7b4e0a5d3485f2cc8993b4caa4a85763b181df964af
-SHA1: 313d74293fe66f6307d3e99fc995476278c83c87
-MD5sum: c3ba210e71820431272c210838993813
+Filename: pool/main/m/minios-tools/minios-tools_1.11.3_all.deb
+Size: 134884
+SHA256: d4ffb5c636a33845a74f6a3f0d5fc9423a380086d96adb9684be1ea7a3b439db
+SHA1: 9d1daeeae6db4cbb7d8122e16843df92ee72da4c
+MD5sum: 1f6f33ba7084e4f1e2093c07db4fbe5c
 Description: MiniOS Linux tools.
  MiniOS Tools is a set of utilities designed to make MiniOS work.
  They include utilities for booting the system as well as
