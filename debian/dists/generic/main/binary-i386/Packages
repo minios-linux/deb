@@ -21,19 +21,19 @@ Description: default icon theme of GNOME.
 
 Package: aufs-ng-dkms
 Source: aufs-ng
-Version: 0~git20261130.5df7879-0minios1
+Version: 0~git20261214.d90e49d-0minios1
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 278
+Installed-Size: 281
 Depends: dkms (>= 3.0.11)
 Homepage: https://github.com/fulalas/aufs-ng
 Priority: optional
 Section: kernel
-Filename: pool/main/a/aufs-ng/aufs-ng-dkms_0~git20261130.5df7879-0minios1_all.deb
-Size: 68284
-SHA256: 8de066225298f2da7511b0351d29749ebfc337ee96f036339be9b86f21fbe403
-SHA1: be9192071a15f3431c9d33f7809adce488582d53
-MD5sum: 366c4587a86ed87c58f88c6fdf32fe17
+Filename: pool/main/a/aufs-ng/aufs-ng-dkms_0~git20261214.d90e49d-0minios1_all.deb
+Size: 68976
+SHA256: 653558f9616cdd1092a51d4b19b7d73676662660dda51bba79e166db09c068ba
+SHA1: 94b187322444c824da130ae2001b8371912e5060
+MD5sum: c30c67f4760ba7971f99c04d7f3ee0b2
 Description: standalone AUFS-compatible union filesystem in DKMS format
  aufs-ng is a small, standalone union filesystem intended as a drop-in
  kernel-side replacement for AUFS, primarily for live Linux systems. It uses
@@ -2099,10 +2099,10 @@ Description: MiniOS integration for the Thunar file manager
  minios-tools and keeps the user's existing Thunar custom actions intact.
 
 Package: minios-tools
-Version: 1.11.3
+Version: 1.11.4
 Architecture: all
 Maintainer: crims0n <crims0n@minios.dev>
-Installed-Size: 699
+Installed-Size: 700
 Depends: bash (>= 4.4), coreutils (>= 8.28), e2fsprogs, gettext-base (>= 0.19), grep (>= 3.1), sed (>= 4.4), mawk (>= 1.3), python3 (>= 3.6), squashfs-tools (>= 1:4.3-6ubuntu0.18.04.4+minios1), util-linux (>= 2.31)
 Recommends: x11-xserver-utils, xfce4-settings, procps
 Suggests: polkitd | policykit-1, pkexec | policykit-1
@@ -2111,11 +2111,11 @@ Provides: minios-data-path
 Homepage: https://minios.dev
 Priority: optional
 Section: utils
-Filename: pool/main/m/minios-tools/minios-tools_1.11.3_all.deb
-Size: 134884
-SHA256: d4ffb5c636a33845a74f6a3f0d5fc9423a380086d96adb9684be1ea7a3b439db
-SHA1: 9d1daeeae6db4cbb7d8122e16843df92ee72da4c
-MD5sum: 1f6f33ba7084e4f1e2093c07db4fbe5c
+Filename: pool/main/m/minios-tools/minios-tools_1.11.4_all.deb
+Size: 135420
+SHA256: 97c660f8d9f8ef84888d893fa26402020bbac041fad0d25a31af94304e0a5d3b
+SHA1: 74dfec5018ed2da7d50fe4229b194d225ab2f546
+MD5sum: dccc9e1787a15e19a384a87723a519e2
 Description: MiniOS Linux tools.
  MiniOS Tools is a set of utilities designed to make MiniOS work.
  They include utilities for booting the system as well as
